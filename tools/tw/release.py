@@ -36,7 +36,8 @@ PRODUCT = "The Bistro: Challenge Taiwan - English Edition"
 CHECKED = ("translation/", "tools/", "installer/", "manifests/", "tests/", "docs/", "manual/",
            "README", "LICENSE", ".git")     # .git: .github/, .gitignore
 DRIVE_PATH = re.compile(r"\b[A-Z]:[\\/](?!Games\b|Windows\b)[A-Za-z]")   # a folder on somebody's PC
-NO_CJK = ("translation/", "manifests/", "manual/", "README", "docs/")
+NO_CJK = ("translation/", "manifests/", "manual/", "docs/")
+TITLE_ZH = "夢幻西餐廳之決戰全台灣"   # the game's own title: README may name it
 PY = sys.executable
 
 
@@ -64,7 +65,8 @@ def repo_check(rx):
             continue
         text = (ROOT / name).read_bytes().decode("utf-8", "replace")
         for n, line in enumerate(text.splitlines(), 1):
-            if (name.startswith(NO_CJK) and b1rel.CJK.search(line)) or b1rel.private_hits(line, rx) \
+            cjk = b1rel.CJK.search(line.replace(TITLE_ZH, "") if name == "README.md" else line)
+            if (name.startswith(NO_CJK + ("README",)) and cjk) or b1rel.private_hits(line, rx) \
                     or DRIVE_PATH.search(line):
                 bad.append(f"{name}:{n}")
     if bad:
@@ -85,10 +87,12 @@ def third_party_text() -> bytes:
 
 def readme_text(version: str) -> bytes:
     """README.txt for the install folder (Setup's finish page links it): README.md's "Playing" section as plain text."""
-    md = ascii_doc(ROOT / "README.md", "README.txt")
+    md = (ROOT / "README.md").read_text(encoding="utf-8").replace("\r\n", "\n")
     sec = next((p for p in re.split(r"(?m)^## ", md) if p.split("\n", 1)[0].strip() == "Playing"), None)
     if sec is None:
         raise SystemExit("README.md has no '## Playing' section (needed for README.txt)")
+    if not sec.isascii():
+        raise SystemExit("README.md: the 'Playing' section must be ASCII (README.txt)")
     head = f"{PRODUCT} {version}"
     out = [head, "=" * len(head), "", "An unofficial English translation of Wayi's Challenge Taiwan (PSD's The Bistro).",
            "Start the game from the Start menu: Challenge Taiwan (English).", "", "Playing", "-------", ""]

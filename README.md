@@ -23,7 +23,7 @@
 
 <br>
 
-**The Bistro: Challenge Taiwan** (Wayi, 2000) is the Taiwan edition of PSD's restaurant-management simulation
+**The Bistro: Challenge Taiwan** (*夢幻西餐廳之決戰全台灣*, Wayi, 2000) is the Taiwan edition of PSD's restaurant-management simulation
 The Bistro. Wayi moved the game from Tokyo to Taiwan: start with a small shop at the Zhongli night market, design
 your dining room, hire cooks and waiters, mix hamburg steaks and gratins with Beef Noodle Soup, Stinky Tofu and
 Bubble Milk Tea, and work your way through 14 Taiwanese locations, from Keelung to Kenting, to become the Greatest
@@ -104,7 +104,7 @@ English item names are spelled right.
 
 | Step | What to do |
 |---|---|
-| **You need** | Windows 10 or 11 &middot; about 160 MB of free disk space (the game takes about 120 MB) &middot; your own copy of Wayi's **Challenge Taiwan** (2000; see step 3) |
+| **You need** | Windows 10 or 11 &middot; about 160 MB of free disk space (the game takes about 120 MB) &middot; your own copy of Wayi's **Challenge Taiwan**, *夢幻西餐廳之決戰全台灣* (2000; see step 3) |
 | **1. Download** | `ChallengeTaiwan-English-Setup-1.0.0.exe` from [Releases](../../releases/latest) |
 | **2. Run it** | Windows may say "Windows protected your PC" because the installer isn't signed: click **More info**, then **Run anyway**. (If your PC uses **Smart App Control**, it blocks the installer outright, because Smart App Control can't make exceptions for single programs; the only way around it is to turn Smart App Control off in Windows Security.) |
 | **3. Choose your copy** | Setup usually finds your copy by itself. If not, click **Folder...** (CD, installed or hard-disk copy, or an extracted download) or **File...** (disc image: .iso, .img or .bin). Extract .rar, .zip or .7z downloads first, for example with 7-Zip; the repacked installer (Setup.exe with disk*.pak files) can't be read. Setup checks every file; your copy is never changed |
