@@ -1,0 +1,227 @@
+id	sha1	en
+SPOT/LOCAL.MAG:6:0	662aba8ff280	Formosa Foodtime
+SPOT/LOCAL.MAG:24:0	d7464c6bfd33	Taiwan Lad
+SPOT/LOCAL.MAG:26:0	d9dd04aa46be	Little Gourmet Shop
+SPOT/LOCAL.MAG:42:0	d74599e440b8	Gourmet Come-Again
+SPOT/LOCAL.MAG:45:0	e2491124afbe	Izakaya Mannendoko
+SPOT/LOCAL.MAG:51:0	89f1956c9774	Gutsy Gourmet
+SPOT/R0SPOT1.SPT:10:0	1d10894a209e	Zhongli Night Market
+SPOT/R0SPOT1.SPT:13:0	4a29ab0fab8a	A mix of homes and shops. Busy on holidays and after dark, but most customers don't spend much.
+SPOT/R1SPOT2.SPT:10:0	365bc6424fa9	Hsinchu City God Temple
+SPOT/R1SPOT2.SPT:13:0	a8195a3bdafb	Big crowds gather around the City God Temple, mostly older folks and families. They don't ask for much luxury or trendiness.
+SPOT/R1SPOT3.SPT:10:0	0dc7afc1a820	Keelung Miaokou
+SPOT/R1SPOT3.SPT:13:0	eff84a8510e3	Near Keelung Harbor, but not in the busy city center. Plenty of visitors spend money here, and the crowds only grow at night.
+SPOT/R2SPOT4.SPT:10:0	ccec5ced7e1f	Taipei Nanyang Street
+SPOT/R2SPOT4.SPT:13:0	f6cc5086226b	Cram schools everywhere. Busy foot traffic means strong demand for restaurants. Customers range from students to office workers.%nNo need to be very upscale here.
+SPOT/R2SPOT5.SPT:10:0	6a0f768d5dd1	Yilan Jiaoxi
+SPOT/R2SPOT5.SPT:13:0	b385ad788c65	A famous natural hot spring resort. Mostly holiday visitors, who spend a bit more than most.
+SPOT/R3SPOT11.SPT:10:0	04337c413881	Kaohsiung Xinjuejiang
+SPOT/R3SPOT11.SPT:13:0	fd9742d171c9	Department store towers and upscale shops all around. An ideal shopfront.%nA colorful mix of customers, busy on weekdays and holidays alike.
+SPOT/R3SPOT13.SPT:10:0	88295a044298	Taipei Dinghao
+SPOT/R3SPOT13.SPT:13:0	be0ee03c6be4	A typical office district, packed with famous brand stores. Very busy on weekdays and holidays, even late at night. Customers expect top trendiness and luxury.
+SPOT/R3SPOT6.SPT:10:0	8c2faaaf58d5	Taichung Zhonghua Road
+SPOT/R3SPOT6.SPT:13:0	12774fe9be72	Taichung is the transport hub between north and south, drawing all kinds of customers. Big crowds that spend well, but keep the shop clean and trendy.
+SPOT/R3SPOT7.SPT:10:0	cc8d709b5fe4	Taipei Ximending
+SPOT/R3SPOT7.SPT:13:0	17b1ada4df5c	Greater Taipei's top hangout for young people. They demand trendiness and some luxury too. An even wider crowd on holidays.
+SPOT/R3SPOT8.SPT:10:0	0ec9ffa23750	Tainan
+SPOT/R3SPOT8.SPT:13:0	41d314e482b9	A thriving business area with easy transport that draws big crowds, mostly office workers. They care about luxury and cleanliness.
+SPOT/R3SPOT9.SPT:10:0	af9269fbb5bb	Taipei Beitou
+SPOT/R3SPOT9.SPT:13:0	f63b7154fe0e	The Beitou hot springs have always been popular.%nA mixed crowd, mostly tourists, busy on weekdays and holidays alike. They spend well, but expect more luxury.
+SPOT/R4SPOT10.SPT:10:0	e1dedb8c3e68	Hualien Taroko
+SPOT/R4SPOT10.SPT:13:0	62e0672fc838	An upscale restaurant in the national park. A shop that gets noticed.%nMostly tourists from home and abroad. Pricey, but worth it. Customers expect ever more luxury.
+SPOT/R4SPOT12.SPT:10:0	247cf5edc646	Hengchun Kenting
+SPOT/R4SPOT12.SPT:13:0	fc8bac808d8c	A famous resort in southern Taiwan. A very wide range of customers, with huge crowds on holidays. Luxury matters here.
+SPOT/R4SPOT14.SPT:10:0	1ab4f8579820	Taipei Tianmu
+SPOT/R4SPOT14.SPT:13:0	48cda4ab2563	Taipei's most exclusive area. Customers are very trend-conscious and expect plenty of luxury, but don't mind the prices.
+SPOT/S10_BAK.FIG:12:0	e1dedb8c3e68	Hualien Taroko Shop
+SPOT/S11_BAK.FIG:12:0	04337c413881	Kaohsiung Xinjuejiang Shop
+SPOT/S12_BAK.FIG:12:0	247cf5edc646	Hengchun Kenting Shop
+SPOT/S13_BAK.FIG:12:0	88295a044298	Taipei Dinghao Shop
+SPOT/S14_BAK.FIG:12:0	1ab4f8579820	Taipei Tianmu Shop
+SPOT/S1_BAK.FIG:12:0	b75f8b3615fb	Zhongli Night Market Shop
+SPOT/S2_BAK.FIG:12:0	365bc6424fa9	Hsinchu City God Temple Shop
+SPOT/S3_BAK.FIG:12:0	0dc7afc1a820	Keelung Miaokou Shop
+SPOT/S4_BAK.FIG:12:0	ccec5ced7e1f	Taipei Nanyang Street Shop
+SPOT/S5_BAK.FIG:12:0	6a0f768d5dd1	Yilan Jiaoxi Shop
+SPOT/S6_BAK.FIG:12:0	8c2faaaf58d5	Taichung Zhonghua Road Shop
+SPOT/S7_BAK.FIG:12:0	cc8d709b5fe4	Taipei Ximending Shop
+SPOT/S8_BAK.FIG:12:0	0ec9ffa23750	Tainan Shop
+SPOT/S9_BAK.FIG:12:0	af9269fbb5bb	Taipei Beitou Shop
+SPOT/SPOT1.MAG:6:0	8485ed65e8e4	Night Market Scoop
+SPOT/SPOT1.MAG:19:0	ba91b57e0958	Original Gourmet Kathy
+SPOT/SPOT1.MAG:22:0	010685c3dca6	Everyday Ramen
+SPOT/SPOT1.MAG:27:0	e9c116d6386e	Wang's Beef Noodles
+SPOT/SPOT1.MAG:31:0	426b3420a19c	Taste of First Love
+SPOT/SPOT1.MAG:32:0	0f9037e9938d	Taisho Gourmet House
+SPOT/SPOT1.MAG:34:0	11d95e294e07	Jinjin Braised Shop
+SPOT/SPOT1.MAG:35:0	8550e1385002	Adam's Place
+SPOT/SPOT1.MAG:37:0	db3d0730caba	Fried Rice King
+SPOT/SPOT1.MAG:38:0	83a472860e53	Restaurant Demon
+SPOT/SPOT1.MAG:41:0	6063286a1752	One-Bite Misua
+SPOT/SPOT1.MAG:43:0	cab47a2ab40e	Refined Gourmet
+SPOT/SPOT1.MAG:44:0	0c37381903cc	Ali Baba Taoyuan
+SPOT/SPOT1.MAG:47:0	b3b27ec7457c	Take-a-Break Cafe
+SPOT/SPOT1.MAG:49:0	5d57ae9892f9	Wu's Stinky Tofu
+SPOT/SPOT1.MAG:52:0	a244c28b344a	Gourmet Map
+SPOT/SPOT10.MAG:6:0	c0ee0af8951a	Gourmet Style
+SPOT/SPOT10.MAG:14:0	87ac7c932c4f	Ichiban Gourmet
+SPOT/SPOT10.MAG:19:0	47b569e058b1	Gourmet Tiger
+SPOT/SPOT10.MAG:24:0	24619e48343b	Gourmet Tamba
+SPOT/SPOT10.MAG:30:0	b796977aedc1	Gourmet Panda
+SPOT/SPOT10.MAG:31:0	a7a4de626994	Nippon Gourmet Papaya
+SPOT/SPOT10.MAG:37:0	3186db0a7246	Gourmet Hall
+SPOT/SPOT10.MAG:38:0	ab80fd309a83	World Gourmet Hall
+SPOT/SPOT10.MAG:42:0	0772c37ff0bb	Gourmet Aegean
+SPOT/SPOT10.MAG:46:0	d9dd04aa46be	Little Gourmet Shop
+SPOT/SPOT11.MAG:15:0	e19bd0b6ad4a	Blitz Gourmet
+SPOT/SPOT11.MAG:16:0	88ae0a04a0e5	Gourmet La La La
+SPOT/SPOT11.MAG:18:0	c67b6ed1138c	Gourmet Club Willie
+SPOT/SPOT11.MAG:37:0	e44aceaeb5d0	Yomeiken Kaohsiung Main
+SPOT/SPOT11.MAG:41:0	2d38e0f96c1f	Gourmet Storm Spirit
+SPOT/SPOT11.MAG:44:0	4066f760749a	Gourmet Manhattan
+SPOT/SPOT12.MAG:6:0	0814d3396e85	South Taiwan Club
+SPOT/SPOT12.MAG:14:0	663a5a4a8861	Gourmet Theater
+SPOT/SPOT12.MAG:22:0	f007f3ccb7b9	South Taiwan Diner
+SPOT/SPOT12.MAG:26:0	cdec52106efc	Gourmet France
+SPOT/SPOT12.MAG:45:0	828d46df3d79	Gourmet Kid
+SPOT/SPOT12.MAG:51:0	7ee7030a2f24	Gourmet Mountain
+SPOT/SPOT12.MAG:53:0	821d0bb5cf26	LemondED Kenting
+SPOT/SPOT13.MAG:6:0	88b052264f25	Good Eaters
+SPOT/SPOT13.MAG:15:0	b44e8aadc1fc	Dinghao Restaurant
+SPOT/SPOT13.MAG:18:0	463839349fa4	Gourmet Nook
+SPOT/SPOT13.MAG:19:0	cbb782f04f79	Mimi Gourmet Nook
+SPOT/SPOT13.MAG:24:0	304a3a5223db	Gourmet Man
+SPOT/SPOT13.MAG:31:0	943f537c355d	Gourmet Jude
+SPOT/SPOT13.MAG:34:0	643348917aac	Country Gourmet
+SPOT/SPOT13.MAG:37:0	f74d178b4393	Kankaro Gourmet
+SPOT/SPOT14.MAG:17:0	f67f058e57ea	Gourmet Blue Dog
+SPOT/SPOT14.MAG:19:0	736b9e6d1fa0	Ginzamaru Tianmu
+SPOT/SPOT14.MAG:27:0	6c869930eabd	Gourmet Peaceful
+SPOT/SPOT14.MAG:28:0	1db32ecdac20	Cafe Touch Tianmu
+SPOT/SPOT14.MAG:31:0	a000e4ce2106	Mild Daijin Tianmu
+SPOT/SPOT14.MAG:35:0	f4c8ad803359	Gourmet Number One
+SPOT/SPOT14.MAG:53:0	ca8109764b2d	Black Rose Clan Tianmu
+SPOT/SPOT2.MAG:6:0	bb9c4d15225d	Taiwan Snacks
+SPOT/SPOT2.MAG:14:0	de26c0638c44	Tasty House
+SPOT/SPOT2.MAG:15:0	548caf704fe6	Go Go Honpo Hsinchu
+SPOT/SPOT2.MAG:16:0	69bbc07ce86e	Bistro Hiro
+SPOT/SPOT2.MAG:17:0	f4b0ed7cca2f	Flyin' V Hsinchu
+SPOT/SPOT2.MAG:18:0	b98af58b5868	Mamboken Hsinchu
+SPOT/SPOT2.MAG:23:0	3cc09abcf246	Seiyo Ryori Gen Hsinchu
+SPOT/SPOT2.MAG:25:0	603add889e00	Gourmet Chame
+SPOT/SPOT2.MAG:26:0	0bc1fc5fe243	Yamanaka Diner
+SPOT/SPOT2.MAG:30:0	d6e8261b7124	Firefly Gourmet
+SPOT/SPOT2.MAG:31:0	801fe88fce6c	Kisuiya Hsinchu
+SPOT/SPOT2.MAG:32:0	b23d9d375684	Kabochatei Hsinchu
+SPOT/SPOT2.MAG:33:0	007174fd080a	Tomita Gourmet
+SPOT/SPOT2.MAG:37:0	79c8087b789b	Koimo Hsinchu
+SPOT/SPOT2.MAG:38:0	4fbc53fd7451	Ozaraya Shokudo Hsinchu
+SPOT/SPOT2.MAG:39:0	bdde831fe721	Robinson Gourmet
+SPOT/SPOT2.MAG:41:0	3fd0016cd8bf	Hot Hot Hsinchu
+SPOT/SPOT2.MAG:46:0	39ffa1274728	Summer House Kobashi
+SPOT/SPOT2.MAG:49:0	1db69ff03732	Gourmet Ramenia
+SPOT/SPOT2.MAG:51:0	3186db0a7246	Gourmet Hall
+SPOT/SPOT2.MAG:52:0	9ad11a960e32	Gourmet Pub King
+SPOT/SPOT2.MAG:53:0	678c983703a7	Yoyo-tei Hsinchu
+SPOT/SPOT3.MAG:6:0	ce5d722e8bca	Keelung Eats
+SPOT/SPOT3.MAG:14:0	bac5cfc069ab	Hyper Gourmet Tetsu
+SPOT/SPOT3.MAG:15:0	ae09fae818b0	Little Flower Main
+SPOT/SPOT3.MAG:18:0	518e731ba2af	Xiaomei Sisters' Kitchen
+SPOT/SPOT3.MAG:19:0	5eff440bdb64	Tokyo Gourmet Hall Keelung
+SPOT/SPOT3.MAG:20:0	d249582f147d	Nippon Gourmet Ichitaro
+SPOT/SPOT3.MAG:21:0	0b6640dccd09	Gourmet Dome Keelung
+SPOT/SPOT3.MAG:22:0	c89f87f30e03	Spice Keelung
+SPOT/SPOT3.MAG:23:0	00ca691b9a82	Gourmet Mambo
+SPOT/SPOT3.MAG:25:0	836dfb5db475	Gourmet Time
+SPOT/SPOT3.MAG:30:0	f8a26baae1ce	Gourmet Quick
+SPOT/SPOT3.MAG:31:0	ff68782b0c9b	Tokyo Ryutei Keelung
+SPOT/SPOT3.MAG:32:0	ce5b23733cf4	Strawberry Gourmet
+SPOT/SPOT3.MAG:38:0	a9ff732b1181	Gourmet Pro Club
+SPOT/SPOT3.MAG:41:0	d212d4104d3a	Gourmet Palace Keelung
+SPOT/SPOT3.MAG:42:0	264afccd86e7	Gourmet Bangles
+SPOT/SPOT3.MAG:43:0	1dcea2ddb044	Gourmet Salon Nishijima
+SPOT/SPOT3.MAG:45:0	0bfbb7b24940	The Sun Keelung
+SPOT/SPOT3.MAG:47:0	65114734ebfa	Lassie Gourmet
+SPOT/SPOT3.MAG:49:0	65d45ca640fd	Gourmet Sub
+SPOT/SPOT3.MAG:52:0	23153791f865	Keelung Gourmet Inn
+SPOT/SPOT4.MAG:6:0	5a06b824ae2c	Eat All Taipei
+SPOT/SPOT4.MAG:20:0	e88c8b5c56db	Western Set Meals
+SPOT/SPOT4.MAG:22:0	6f5b4beb60e5	Kanto Gourmet Union No.4
+SPOT/SPOT4.MAG:25:0	5cce0524884d	Snack Stand
+SPOT/SPOT4.MAG:26:0	f1f97b2b2125	Gourmet Hollywood
+SPOT/SPOT4.MAG:30:0	a8d6df2a9bd4	Mars Nanyang
+SPOT/SPOT4.MAG:32:0	a632cca459e8	Gourmet Hall Orion
+SPOT/SPOT4.MAG:35:0	41d86ea4b639	Gourmet Beethoven
+SPOT/SPOT4.MAG:36:0	2384e32278d5	Yeemar's Nanyang
+SPOT/SPOT4.MAG:37:0	5cb93b9981d2	Gourmet Happy End
+SPOT/SPOT4.MAG:38:0	392c390e6a00	Ishikura Gourmet Inn
+SPOT/SPOT4.MAG:39:0	9438a9e62bef	Gourmet Box
+SPOT/SPOT4.MAG:42:0	3bc0906edf08	Kitty's Place
+SPOT/SPOT4.MAG:43:0	aa9e1a9d1ada	Surprise Kitchen Nanyang
+SPOT/SPOT4.MAG:49:0	f081070b7faa	Gourmet Kalajan
+SPOT/SPOT4.MAG:50:0	011c8c5c9791	Gourmet Gold Medal
+SPOT/SPOT4.MAG:51:0	326024fab032	Ginza Gourmet
+SPOT/SPOT5.MAG:6:0	50aeab1a1645	Lanyang Report
+SPOT/SPOT5.MAG:17:0	f2d7870a7ae6	Gourmet Cafe Clean
+SPOT/SPOT5.MAG:19:0	73c4492feb43	Gourmet People Jiaoxi
+SPOT/SPOT5.MAG:22:0	5ffd3b69991d	Popular Western Cuisine
+SPOT/SPOT5.MAG:35:0	7d1f14159205	Gourmet New World
+SPOT/SPOT5.MAG:37:0	8758fbcf7799	Shiraishi Gourmet
+SPOT/SPOT5.MAG:39:0	73c4492feb43	Gourmet People Jiaoxi
+SPOT/SPOT5.MAG:45:0	9cbb3bf8eafe	Tokyo Gourmet Jiaoxi
+SPOT/SPOT6.MAG:6:0	a2119139bb31	Eat Drink Man Woman
+SPOT/SPOT6.MAG:15:0	4744bba1b7da	Tenshodo Zhonghua
+SPOT/SPOT6.MAG:17:0	ff1d2bded217	Gourmet Inn Koishi
+SPOT/SPOT6.MAG:19:0	d89095fca9e9	New Japan Lunch Zhonghua
+SPOT/SPOT6.MAG:22:0	7e5cb53f961a	Gourmet Innocent
+SPOT/SPOT6.MAG:26:0	18ce47ef492c	Gourmet Hall Ichiban
+SPOT/SPOT6.MAG:30:0	9ddf3388acda	Gourmet Family
+SPOT/SPOT6.MAG:31:0	72369fb45a20	Tutu Zhonghua
+SPOT/SPOT6.MAG:38:0	a769eddefc2b	Gourmet Fire Ball
+SPOT/SPOT6.MAG:42:0	57206df8a1c3	The Odd Place
+SPOT/SPOT6.MAG:44:0	ec2c3cfd72c6	Gourmet Diamond
+SPOT/SPOT6.MAG:48:0	b649169d3c92	Heisei Gourmet King
+SPOT/SPOT6.MAG:53:0	9d0ed8f763a0	Gourmet Flame
+SPOT/SPOT7.MAG:6:0	375837befd83	Ximending WOW!
+SPOT/SPOT7.MAG:14:0	444c4a98c040	Restaurant Jupiter
+SPOT/SPOT7.MAG:16:0	1a3c66064385	Hide's Gourmet
+SPOT/SPOT7.MAG:20:0	4ceb2af68b38	Gourmet Zashiki Matsumi
+SPOT/SPOT7.MAG:24:0	34effb37ceb4	Gourmet Kashiwada
+SPOT/SPOT7.MAG:29:0	e51ffcd1ee61	Gourmet Market
+SPOT/SPOT7.MAG:31:0	64568ab6d959	Ichioka's Gourmet
+SPOT/SPOT7.MAG:32:0	86d61a927f99	Gourmet Free
+SPOT/SPOT7.MAG:37:0	f65768c31b4b	Gourmet Big Bonus
+SPOT/SPOT7.MAG:42:0	9380205524d5	Gourmet Corner
+SPOT/SPOT7.MAG:43:0	9306779fbe82	All-Round Gourmet Hall
+SPOT/SPOT7.MAG:44:0	ad9dc774e6b0	James Fune Ximending
+SPOT/SPOT7.MAG:46:0	f39714c8ae27	Gourmet Baby
+SPOT/SPOT7.MAG:47:0	bac374c5ee50	Gourmet Under
+SPOT/SPOT7.MAG:50:0	5e100407f734	Gourmet Workshop
+SPOT/SPOT7.MAG:52:0	a2026f34e5f3	Gourmet Honey
+SPOT/SPOT7.MAG:53:0	7978ef3fae11	Tenpudo Ximending
+SPOT/SPOT8.MAG:6:0	2862f96a7306	Tainan Up
+SPOT/SPOT8.MAG:17:0	2fa87c4a34c2	Gourmet House
+SPOT/SPOT8.MAG:20:0	0266cb05a453	Western Cuisine
+SPOT/SPOT8.MAG:22:0	45d004423612	Gourmet Bites
+SPOT/SPOT8.MAG:23:0	95dd97bf015a	Muranishi Gourmet Dojo
+SPOT/SPOT8.MAG:28:0	29b037369c0a	Gourmet Peanuts
+SPOT/SPOT8.MAG:31:0	76db6f1d2ea9	Gourmet Lane
+SPOT/SPOT8.MAG:36:0	41a623a01d64	Gourmet Chain Tainan
+SPOT/SPOT8.MAG:38:0	6ffd3eec9392	Gourmet Totoro
+SPOT/SPOT8.MAG:41:0	b10c12f6eb68	Gourmet Cafe Murasaki
+SPOT/SPOT8.MAG:43:0	cd27ccc6ace9	Gourmet Pavilion
+SPOT/SPOT8.MAG:46:0	06e795ea25e5	Gourmet Gate
+SPOT/SPOT8.MAG:47:0	0030c603bdf2	Gourmet Den
+SPOT/SPOT9.MAG:6:0	b5218651e92d	City Life
+SPOT/SPOT9.MAG:15:0	be7e43900726	Gourmet Pro Yamashiro
+SPOT/SPOT9.MAG:16:0	2a2ddb3b4961	Gourmet School
+SPOT/SPOT9.MAG:19:0	47ac8bdfa5b8	Gourmet Toyokawa
+SPOT/SPOT9.MAG:23:0	3eea1c2e9cac	Gourmet Fresh
+SPOT/SPOT9.MAG:26:0	e723b14c3391	Gourmet Wayama
+SPOT/SPOT9.MAG:35:0	3184d4801120	Gourmet Maestro
+SPOT/SPOT9.MAG:40:0	5fd89a3bd5d5	Gourmet House Red
+SPOT/SPOT9.MAG:41:0	7634ebce461b	Gourmet Subway
+SPOT/SPOT9.MAG:43:0	b26049fb7f72	Gourmet Boy
+SPOT/SPOT9.MAG:46:0	d4febcd088d0	Sasaki Gourmet Inn
+SPOT/SPOT9.MAG:47:0	8989d2bc0d03	Gourmet Marine
+SPOT/SPOT9.MAG:49:0	d26fa2e4a9c0	Gourmet Punch House

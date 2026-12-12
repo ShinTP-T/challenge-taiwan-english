@@ -1,0 +1,47 @@
+id	sha1	en
+menu:128:2.1	81b43c01d677	&Music
+menu:128:3.0	2288bc38838f	&Ting Hsiao-chin Video...
+dlg:100:title	70ec29f98474	Ting Hsiao-chin Music Video
+dlg:100:0:65535	230b8778c3fc	Challenge Taiwan v1.05
+dlg:100:3:65535	5cd7fd776321	The Bistro: Challenge Taiwan
+dlg:100:4:65535	9aa126a7fcaf	Copyright (C) 2000\nWayi International Co., Ltd.
+dlg:133:0:65535	301efe672499	Background Music
+dlg:137:9:65535	d3983b90f0c9	NT$40,000
+dlg:137:10:65535	dce5a91a84a1	Upkeep NT$500/mo
+dlg:137:12:65535	d3983b90f0c9	NT$40,000
+dlg:137:13:65535	dce5a91a84a1	Upkeep NT$500/mo
+dlg:137:15:65535	7f525d836efe	NT$80,000
+dlg:137:16:65535	831f9215ddd8	Upkeep NT$1,000/mo
+dlg:137:18:65535	0ee5f9905e90	NT$200,000
+dlg:137:19:65535	69079f6bae65	Upkeep NT$1,500/mo
+dlg:143:51:65535	133478ad807d	Interest
+dlg:149:16:65535	c2f9a94ed868	NT$
+dlg:150:14:65535	c2f9a94ed868	NT$
+dlg:151:12:65535	c2f9a94ed868	NT$
+dlg:152:12:65535	c2f9a94ed868	NT$
+dlg:155:12:4294967295	c2f9a94ed868	NT$
+dlg:155:14:4294967295	c2f9a94ed868	NT$
+dlg:170:13:65535	c2f9a94ed868	NT$
+dlg:171:14:4294967295	c2f9a94ed868	NT$
+dlg:171:15:4294967295	c2f9a94ed868	NT$
+dlg:171:16:4294967295	c2f9a94ed868	NT$
+dlg:171:17:4294967295	c2f9a94ed868	NT$
+dlg:172:title	5cd7fd776321	The Bistro: Challenge Taiwan
+dlg:173:title	47a0cf8f8ae7	Loan
+dlg:173:0:65535	b074bb8a6d77	Credit limit:
+dlg:173:2:65535	e8d2ad209fbb	x NT$10k
+dlg:173:5:65535	d9e08446b9cc	Amount
+dlg:173:10:65535	c2f9a94ed868	NT$
+dlg:173:18:65535	c2f9a94ed868	NT$
+dlg:173:19:65535	c2f9a94ed868	NT$
+dlg:173:20:65535	c2f9a94ed868	NT$
+dlg:173:21:1317	99b06154aa51	Borrow
+dlg:175:29:4294967295	133478ad807d	Interest
+dlg:180:19:1315	45fc495711fc	Staff morale
+str:417	58888b5214ee	Soldier
+str:425	eb3fad1ac188	Tourist
+str:529	17be51ba3fe2	Ingredients purchased. Total cost: %1.
+str:530	282130c1a617	Not enough funds. Consider a loan or relocating.
+str:567	a63f14c966cc	The requested amount exceeds your credit limit. Loan denied.
+str:605	b090652982c4	Please set the last order time to 23:50 or earlier.
+str:57664	70ec29f98474	Play the Ting Hsiao-chin music video

@@ -1,0 +1,169 @@
+id	sha1	en
+ITEM/ENTRANCE/R0ENT21.ITM:11:0	dcfaa554aaf8	Soft green awning over a woodsy front door.
+ITEM/ENTRANCE/R0ENT22.ITM:11:0	198d22429836	White awning and red brick walls. Neat and bright.
+ITEM/ENTRANCE/R1ENT23.ITM:11:0	a7ac98bc8c57	Simple and friendly. Like coming home.
+ITEM/ENTRANCE/R1ENT24.ITM:11:0	21cfd55e297a	A heavy wooden door with a calm air.
+ITEM/ENTRANCE/R2ENT25.ITM:11:0	3da0545c1405	Wide double wooden doors.
+ITEM/ENTRANCE/R2ENT26.ITM:11:0	21154cbca4f8	A door of large, mirror-like glass.
+ITEM/ENTRANCE/R2ENT27.ITM:11:0	f1880c65b84a	Lots of light and a bright red awning. Trendy.
+ITEM/ENTRANCE/R3ENT28.ITM:11:0	e76189908c83	Elegant wooden doors set with clear glass.
+ITEM/ENTRANCE/R3ENT29.ITM:11:0	caad36663749	Fine, solid stone walls and a heavy wooden door.
+ITEM/ENTRANCE/R3ENT30.ITM:11:0	cdc73f8ff067	An automatic door. Easy in, easy out.
+ITEM/ENTRANCE/R3ENT31.ITM:11:0	74e82d977aae	Vivid red with pretty ornaments. Romantic.
+ITEM/ENTRANCE/R3ENT32.ITM:11:0	98a5e77860fa	A classic European-style entrance.
+ITEM/ENTRANCE/R4ENT33.ITM:11:0	51db4f2725da	Bright glass doors under a green arched canopy. Trendy.
+ITEM/ENTRANCE/R4ENT34.ITM:11:0	68301809e236	Carved doors under an arched canopy. Very classy.
+ITEM/ENTRANCE/R4ENT35.ITM:11:0	3bc8dbc9c7f0	Huge rocks and a solid glass door. Impressive.
+ITEM/EQUITEM/R0KIT02.ITM:12:0	c40568f59009	Standard S18
+ITEM/EQUITEM/R0KIT02.ITM:13:0	d86798b63baf	A simple, practical, easy-to-use kitchen.
+ITEM/EQUITEM/R0REG01.ITM:12:0	38ccbad71d47	Register-Basic
+ITEM/EQUITEM/R0REG01.ITM:13:0	670a1c8b929d	The most common register.
+ITEM/EQUITEM/R0WC01.ITM:12:0	ccff95bd982f	Toilet-Brook No.2
+ITEM/EQUITEM/R0WC6.ITM:12:0	ff7ff2afb7c5	Toilet-Brook No.1
+ITEM/EQUITEM/R1REG02.ITM:12:0	40a7fa45f868	Register-Fresh 1
+ITEM/EQUITEM/R1REG02.ITM:13:0	7c7a3250ecf5	A neat, fresh register.
+ITEM/EQUITEM/R1WC02.ITM:12:0	a14a806dbace	Toilet-Forest99
+ITEM/EQUITEM/R1WC02.ITM:13:0	5f6e7c7413b1	Fresh and space-saving, with a forest feel.
+ITEM/EQUITEM/R2KIT01.ITM:12:0	ea3479208188	Standard S2000
+ITEM/EQUITEM/R2KIT01.ITM:13:0	0e4065860cb2	A neat, simple multi-purpose kitchen.
+ITEM/EQUITEM/R2REG03.ITM:12:0	ebcf3d336217	Register-Happy Maid
+ITEM/EQUITEM/R2REG03.ITM:13:0	ab117c86a5dd	A cute-looking register.
+ITEM/EQUITEM/R2WC03.ITM:12:0	6c07e3d721c4	Toilet-Wayi No.8
+ITEM/EQUITEM/R2WC03.ITM:13:0	a23f63ac7e25	Restroom with faux-marble walls. Classy.
+ITEM/EQUITEM/R3KIT04.ITM:12:0	44d72928d76e	Sky Z
+ITEM/EQUITEM/R3KIT04.ITM:13:0	5f2550704640	A practical kitchen in red brick. Traditional.
+ITEM/EQUITEM/R3KIT05.ITM:12:0	b3ecab364008	Standard 19
+ITEM/EQUITEM/R3KIT05.ITM:13:0	71c634751689	Standard size with elegant trim. Very classy.
+ITEM/EQUITEM/R3REG04.ITM:12:0	63f878fa6e47	Register-Wayi 3
+ITEM/EQUITEM/R3WC04.ITM:12:0	df80083a60de	Toilet-Forest Scent No.9
+ITEM/EQUITEM/R3WC04.ITM:13:0	4a7739267cb4	A top-class, easy-to-clean restroom.
+ITEM/EQUITEM/R4KIT03.ITM:12:0	b80fd4f796c1	Fire AA
+ITEM/EQUITEM/R4KIT03.ITM:13:0	5274cc872ff8	A versatile multi-function kitchen.
+ITEM/EQUITEM/R4KIT06.ITM:12:0	ff30fe6c1f07	Super Fire Z
+ITEM/EQUITEM/R4KIT06.ITM:13:0	5274cc872ff8	A versatile multi-function kitchen.
+ITEM/EQUITEM/R4KIT07.ITM:12:0	2f1883da1555	Super Sky ZZ
+ITEM/EQUITEM/R4KIT07.ITM:13:0	8792adc6a19d	Multi-function kitchen. Cooks many dishes fast.
+ITEM/EQUITEM/R4REG05.ITM:12:0	bd6b1fc635fc	Register-Speed Z
+ITEM/EQUITEM/R4REG05.ITM:13:0	b25747080b31	A register that makes change fast.
+ITEM/EQUITEM/R4WC05.ITM:12:0	18ab20c99268	Toilet-Clear Spring
+ITEM/EQUITEM/R4WC05.ITM:13:0	43e0025001e7	Top-class restrooms, men's and women's. Fine marble walls.
+ITEM/EQUITEM/R4WC06.ITM:12:0	83702bc97b52	Toilet-Clear Spring EX
+ITEM/EQUITEM/R4WC06.ITM:13:0	e3349da65cc8	Dreamy restrooms, men's and women's.
+ITEM/EQUITEM/R4WC07.ITM:12:0	b783ebdf1861	Toilet-Fantasy
+ITEM/EQUITEM/R4WC07.ITM:13:0	21054892342d	Ultra-luxury restrooms, men's and women's. Rustic stone walls.
+ITEM/EQUITEM/R4WC4.ITM:13:0	9656cfa04e53	Luxury restrooms, men's and women's.
+ITEM/FLOOR/R0FLO21.ITM:7:0	ed496fc47a28	Ordinary orange carpet.
+ITEM/FLOOR/R1FLO25.ITM:7:0	47e79b4c88a5	Solid brown carpet.
+ITEM/FLOOR/R2FLO26.ITM:7:0	213acee1e173	Large tiles for a sense of space.
+ITEM/FLOOR/R2FLO27.ITM:7:0	2557276677c1	A fine, glossy floor.
+ITEM/FLOOR/R2FLO30.ITM:7:0	040537710f52	Classy marble floor.
+ITEM/FLOOR/R2FLO31.ITM:7:0	a0aa68977d40	Persian-style checked carpet.
+ITEM/FLOOR/R3FLO09.ITM:7:0	5a813722a2fc	Glossy tiles with an urban feel.
+ITEM/FLOOR/R3FLO20.ITM:7:0	82fca7b57f88	Milky white carpet.
+ITEM/FLOOR/R4FLO32.ITM:7:0	4687d3d7b3c9	A luxury carpet with a style all its own.
+ITEM/FLOOR/R4FLO33.ITM:7:0	f03d0cf4b782	Luxury marble floor.
+ITEM/FLOOR/R4FLO34.ITM:7:0	11d36fc7d6a3	Luxury marble, inlaid with colored stone like a painting.
+ITEM/FLOOR/R4FLO35.ITM:7:0	004e839c1a0d	Neat patterns of colored stone. Very trendy.
+ITEM/TABITEM/R0TAB101.ITM:12:0	deefe788345b	Home No.1-1
+ITEM/TABITEM/R0TAB101.ITM:13:0	b3ca57ee5e08	A simple table set for 1.
+ITEM/TABITEM/R0TAB102.ITM:12:0	2749b3255b1b	Home No.2-1
+ITEM/TABITEM/R0TAB102.ITM:13:0	b3ca57ee5e08	A simple table set for 1.
+ITEM/TABITEM/R0TAB201.ITM:12:0	cfe66de54804	Home No.1-2
+ITEM/TABITEM/R0TAB201.ITM:13:0	77e19b9530eb	A simple table set. Seats 2.
+ITEM/TABITEM/R0TAB202.ITM:12:0	9f03bb7c94f8	Home No.2-2
+ITEM/TABITEM/R0TAB202.ITM:13:0	77e19b9530eb	A simple table set. Seats 2.
+ITEM/TABITEM/R0TAB401.ITM:12:0	6f7dc364910a	Home No.1-4
+ITEM/TABITEM/R0TAB401.ITM:13:0	4fc9ab2487ba	A simple table set. Seats 4.
+ITEM/TABITEM/R0TAB402.ITM:12:0	83e334098380	Home No.2-4
+ITEM/TABITEM/R0TAB402.ITM:13:0	4fc9ab2487ba	A simple table set. Seats 4.
+ITEM/TABITEM/R0TAB601.ITM:12:0	30dd1c9597e9	Home No.1-6
+ITEM/TABITEM/R0TAB601.ITM:13:0	a9eaca425a0b	A simple table set. Seats 6.
+ITEM/TABITEM/R0TAB602.ITM:12:0	880f98404556	Home No.2-6
+ITEM/TABITEM/R0TAB602.ITM:13:0	a9eaca425a0b	A simple table set. Seats 6.
+ITEM/TABITEM/R1TAB103.ITM:12:0	53cbb970bf80	Wayi A-1
+ITEM/TABITEM/R1TAB103.ITM:13:0	af609cb6f079	A bright, vivid table set for 1.
+ITEM/TABITEM/R1TAB104.ITM:12:0	c75b150b6988	Wayi A2-1
+ITEM/TABITEM/R1TAB104.ITM:13:0	af609cb6f079	A bright, vivid table set for 1.
+ITEM/TABITEM/R1TAB203.ITM:12:0	8a4d455bfffd	Wayi A-2
+ITEM/TABITEM/R1TAB203.ITM:13:0	a0172d4cffbe	Bright, vivid table set. Seats 2.
+ITEM/TABITEM/R1TAB204.ITM:12:0	c31593e009d2	Wayi A2-2
+ITEM/TABITEM/R1TAB204.ITM:13:0	a0172d4cffbe	Bright, vivid table set. Seats 2.
+ITEM/TABITEM/R1TAB403.ITM:12:0	2d78c5f250a4	Wayi A-4
+ITEM/TABITEM/R1TAB403.ITM:13:0	37f084fd5843	Bright, vivid table set. Seats 4.
+ITEM/TABITEM/R1TAB404.ITM:12:0	76cdb247e209	Wayi A2-4
+ITEM/TABITEM/R1TAB404.ITM:13:0	37f084fd5843	Bright, vivid table set. Seats 4.
+ITEM/TABITEM/R1TAB603.ITM:12:0	4f84aedb488d	Wayi A-6
+ITEM/TABITEM/R1TAB603.ITM:13:0	eb4fcd16e1cb	Bright, vivid table set. Seats 6.
+ITEM/TABITEM/R1TAB604.ITM:12:0	8f8ff6558edc	Wayi A2-6
+ITEM/TABITEM/R1TAB604.ITM:13:0	eb4fcd16e1cb	Bright, vivid table set. Seats 6.
+ITEM/TABITEM/R2TAB105.ITM:12:0	ff96b1d0eb31	Wayi C-1
+ITEM/TABITEM/R2TAB105.ITM:13:0	e337f419dda1	A solid wooden table set for 1.
+ITEM/TABITEM/R2TAB106.ITM:13:0	a1e073cf6834	A fresh white-wood table set for 1.
+ITEM/TABITEM/R2TAB107.ITM:13:0	d2adc80cfb39	A cute white-wood table set for 1, with stripes.
+ITEM/TABITEM/R2TAB205.ITM:12:0	134015042488	Wayi C-2
+ITEM/TABITEM/R2TAB205.ITM:13:0	3646614d4b8d	Solid wooden table set. Seats 2.
+ITEM/TABITEM/R2TAB206.ITM:13:0	08da2b84bbb1	Fresh white-wood table set. Seats 2.
+ITEM/TABITEM/R2TAB207.ITM:13:0	976dec21ff61	Cute striped white-wood table set. Seats 2.
+ITEM/TABITEM/R2TAB405.ITM:12:0	15bc042dfd48	Wayi C-4
+ITEM/TABITEM/R2TAB405.ITM:13:0	6ad8a986bf4a	Solid wooden table set. Seats 4.
+ITEM/TABITEM/R2TAB406.ITM:13:0	3a33229d172b	Fresh white-wood table set. Seats 4.
+ITEM/TABITEM/R2TAB407.ITM:13:0	d67bdf3e2c9a	Cute striped white-wood table set. Seats 4.
+ITEM/TABITEM/R2TAB605.ITM:12:0	9b52b13dbdef	Wayi C-6
+ITEM/TABITEM/R2TAB605.ITM:13:0	c95cb14eeb11	Solid wooden table set. Seats 6.
+ITEM/TABITEM/R2TAB606.ITM:13:0	e8a0b74db1cf	Fresh white-wood table set. Seats 6.
+ITEM/TABITEM/R2TAB607.ITM:13:0	2bfd2bcb8077	Cute striped white-wood table set. Seats 6.
+ITEM/TABITEM/R3TAB108.ITM:12:0	f8ab4bedacd2	Red Cloth-1
+ITEM/TABITEM/R3TAB108.ITM:13:0	aa1e088d0101	A table set for 1 with a unique cloth.
+ITEM/TABITEM/R3TAB109.ITM:13:0	e4763b7173ef	A table set for 1 with a checked cloth.
+ITEM/TABITEM/R3TAB110.ITM:13:0	3eae5dae39c4	A table set for 1 with a crisp, clean cloth.
+ITEM/TABITEM/R3TAB208.ITM:12:0	ba352643238f	Red Cloth-2
+ITEM/TABITEM/R3TAB208.ITM:13:0	72bc97799e5e	Table set with a unique cloth. Seats 2.
+ITEM/TABITEM/R3TAB209.ITM:13:0	cc2d06d0d425	Table set with a checked cloth. Seats 2.
+ITEM/TABITEM/R3TAB210.ITM:13:0	5e2ed958cc91	Table set with a crisp, clean cloth. Seats 2.
+ITEM/TABITEM/R3TAB408.ITM:12:0	a158f6ddbc39	Red Cloth-4
+ITEM/TABITEM/R3TAB408.ITM:13:0	abfdea379d4e	Table set with a unique cloth. Seats 4.
+ITEM/TABITEM/R3TAB409.ITM:13:0	b3b73c360ca6	Table set with a checked cloth. Seats 4.
+ITEM/TABITEM/R3TAB410.ITM:13:0	95df42ff188c	Table set with a crisp, clean cloth. Seats 4.
+ITEM/TABITEM/R3TAB608.ITM:12:0	528e061d7f9a	Red Cloth-6
+ITEM/TABITEM/R3TAB608.ITM:13:0	7504f9a7f957	Table set with a unique cloth. Seats 6.
+ITEM/TABITEM/R3TAB609.ITM:13:0	7a12063fb124	Table set with a checked cloth. Seats 6.
+ITEM/TABITEM/R3TAB610.ITM:13:0	46859239d217	Table set with a crisp, clean cloth. Seats 6.
+ITEM/TABITEM/R4TAB111.ITM:13:0	934563a6d23c	A table set for 1 with a luxury cloth.
+ITEM/TABITEM/R4TAB211.ITM:13:0	e11349d58e89	Table set with a luxury cloth. Seats 2.
+ITEM/TABITEM/R4TAB411.ITM:13:0	f107ee99fe25	Table set with a luxury cloth. Seats 4.
+ITEM/TABITEM/R4TAB611.ITM:13:0	e3c4605709b2	Table set with a luxury cloth. Seats 6.
+ITEM/WALL1/R0WA121.ITM:10:0	d97a7980462d	A green awning. Fresh and cool.
+ITEM/WALL1/R1WA122.ITM:10:0	9915600cd80b	Glass windows and painted walls.
+ITEM/WALL1/R1WA123.ITM:10:0	83ad271653a2	Finnish-style wooden windows.
+ITEM/WALL1/R1WA124.ITM:10:0	e6e8501ab555	A row of linked windows. Trendy.
+ITEM/WALL1/R1WA125.ITM:10:0	914839875b90	A front of beige tiles.
+ITEM/WALL1/R2WA126.ITM:10:0	7c68839dcb1c	A wall of stacked stone.
+ITEM/WALL1/R2WA127.ITM:10:0	770dab718df6	A cheerful orange-yellow front.
+ITEM/WALL1/R2WA128.ITM:10:0	90f4a6734a5e	Orange-yellow walls with arched windows.
+ITEM/WALL1/R2WA129.ITM:10:0	5c9b1d81782c	Blue awning and big glass windows.
+ITEM/WALL1/R3WA130.ITM:10:0	c09265bbd67f	Brick with green plants. Elegant.
+ITEM/WALL1/R3WA131.ITM:10:0	5ec514305ca0	Showy patterns with a carnival feel.
+ITEM/WALL1/R3WA132.ITM:9:0	662ebb8bbd40	Culture Window
+ITEM/WALL1/R3WA132.ITM:10:0	4754edd4a716	Green patterns with a Chinese flavor.
+ITEM/WALL1/R3WA133.ITM:9:0	080ea1cd680a	Forest City
+ITEM/WALL1/R3WA133.ITM:10:0	5cf584cd93c4	A design rich in natural wood.
+ITEM/WALL1/R4WA134.ITM:9:0	f113f70d9989	Stone City
+ITEM/WALL1/R4WA134.ITM:10:0	58d0d9f7a240	Fine natural stone for a noble look.
+ITEM/WALL1/R4WA135.ITM:9:0	fe8fbd40bc39	European Breeze
+ITEM/WALL1/R4WA135.ITM:10:0	01075101b01f	Custom windows with a classy European air.
+ITEM/WALL2/R0WA221.ITM:11:0	0dd500496476	A wooden wall with a simple small lamp.
+ITEM/WALL2/R0WA222.ITM:11:0	69455a868a18	Rows of logs for a jungle feel.
+ITEM/WALL2/R1WA223.ITM:11:0	3e9f141099c2	White walls on a wooden base.
+ITEM/WALL2/R1WA224.ITM:11:0	bb992fafab95	A heavy, solid stone wall.
+ITEM/WALL2/R1WA225.ITM:11:0	018d644b7f97	Spotlit walls. Trendy.
+ITEM/WALL2/R2WA226.ITM:10:0	6b170c3a50f3	WALLPAPER A2
+ITEM/WALL2/R2WA226.ITM:11:0	5880addd1334	Wallpaper for an elegant feel.
+ITEM/WALL2/R2WA227.ITM:11:0	be7bcec0dfa0	Vases set into the wall add class.
+ITEM/WALL2/R2WA228.ITM:11:0	ec300e77307e	Wooden arches. Classy and trendy.
+ITEM/WALL2/R2WA229.ITM:11:0	2f4c163da418	Pretty patterns and small vases. Very trendy.
+ITEM/WALL2/R3WA230.ITM:11:0	62136a86b414	Dark walls and spotlights. A classic feel.
+ITEM/WALL2/R3WA231.ITM:11:0	38f4f02cc175	A Mexican-style wall.
+ITEM/WALL2/R3WA232.ITM:11:0	7c63f935d27d	Pinstripes and bright lamps. Simple and elegant.
+ITEM/WALL2/R3WA233.ITM:11:0	b400acd988bd	Dim lamps for a calm, peaceful mood.
+ITEM/WALL2/R4WA234.ITM:11:0	4226387d6ca9	A mix of French and Italian style.
+ITEM/WALL2/R4WA235.ITM:11:0	286bd212aea7	Colored stones of all sizes. Dreamlike.

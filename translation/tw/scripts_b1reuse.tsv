@@ -1,0 +1,848 @@
+id	sha1	en
+CLEAN/SAMPLE1.CLN:10:0	d25c111e7ea0	Light Course
+CLEAN/SAMPLE1.CLN:17:0	7867de463b2e	The Light Course gets into every nook and cranny! Leave it to us and relax.
+CLEAN/SAMPLE2.CLN:10:0	cadf90996ade	Heavy Course
+CLEAN/SAMPLE2.CLN:17:0	2475ad1954da	We clean with all our might! Our chemicals and machines wipe out every last germ.
+EVENT/EVENT01.EVT:6:0	59068a7eb139	Cockroach Sighting
+EVENT/EVENT01.EVT:19:0	e27f43b5f46b	Yikes, a cockroach scurried out!%nIt put the customers off their food.
+EVENT/EVENT02.EVT:6:0	c572c8eca1fc	Kitchen Fire 1
+EVENT/EVENT03.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/EVENT04.EVT:6:0	9b4076533313	Gas Leak
+EVENT/EVENT05.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/EVENT05.EVT:20:0	57bf6d53afda	The A/C broke down. Get it repaired.
+EVENT/EVENT06.EVT:6:0	aeb56af86f8a	Typhoon
+EVENT/EVENT06.EVT:20:0	56204750e5cf	A typhoon has made landfall.%nExpect fewer customers today.
+EVENT/EVENT08.EVT:6:0	8234887e572e	Health Inspection 1
+EVENT/EVENT09.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/EVENT09.EVT:22:0	76f9d0feed5c	Hey! They ran off without paying! Jerks!
+EVENT/EVENT10.EVT:6:0	0c1d27493a52	Register Robbery
+EVENT/EVENT10.EVT:19:0	44ba7c301636	Help! The register's been robbed!%nEvery dollar in it is gone. So scary!
+EVENT/EVENT100.EVT:6:0	a2ddabbc052e	Best Restaurant 3
+EVENT/EVENT100.EVT:18:0	bbbe518154a6	The Greatest Restaurant Of The Year!!!%nYou won!!!!%n
+EVENT/EVENT101.EVT:6:0	48bd8cd8424d	Dream Dish
+EVENT/EVENT101.EVT:18:0	f0d4971bc5d6	Congratulations!%nYour award and the Dream Dish recipe!!
+EVENT/EVENT11.EVT:6:0	37bee1b5a2b5	Register Robber Caught
+EVENT/EVENT11.EVT:19:0	b9b3ae5ab7fc	Great news!%nOur camera helped police nab the robber.%nAll the stolen cash is back.
+EVENT/EVENT12.EVT:6:0	f181d68d8f8b	Armed Robbery
+EVENT/EVENT13.EVT:6:0	e78ea7da46d1	Robber Caught
+EVENT/EVENT13.EVT:19:0	cb36bcf061df	Yay! Our cameras and guards got him!%nAll the money was recovered.
+EVENT/EVENT14.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/EVENT14.EVT:23:0	106808aa93ef	Oh no, we've been burgled!%nYesterday's takings were all stolen.%nNothing else seems to be missing.
+EVENT/EVENT15.EVT:6:0	b5536562fd07	Burglar Caught
+EVENT/EVENT15.EVT:19:0	4078b0acc4bc	Great!%nOur infrared camera caught the burglar.%nAll the stolen money is back. Hooray!
+EVENT/EVENT16.EVT:6:0	6e3375570d99	Rival Opens 1
+EVENT/EVENT16.EVT:19:0	5cdeaab0b277	A new restaurant opened nearby.%nI hope we don't lose customers.
+EVENT/EVENT17.EVT:6:0	923762393620	Rival Opens 2
+EVENT/EVENT17.EVT:19:0	26928e5e224d	Uh-oh! A big restaurant opened nearby.%nI hope we don't lose customers.
+EVENT/EVENT18.EVT:6:0	ee80595b86d1	New Attraction Opens
+EVENT/EVENT18.EVT:19:0	421a82421cf5	A restaurant row is forming nearby!!%nCustomers should flood in!
+EVENT/EVENT20.EVT:6:0	eb4fe661499d	Food Prices Soar
+EVENT/EVENT20.EVT:19:0	63f9857084e9	Hard times! Food costs are now x%%.1f.
+EVENT/EVENT21.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/EVENT21.EVT:18:0	43cc9a104618	Great! Food costs fell to x%%.1f.
+EVENT/EVENT22.EVT:6:0	b60355fb8671	Celebrity Visit
+EVENT/EVENT22.EVT:23:0	9f8d3b302aaf	A celebrity came to eat here!
+EVENT/EVENT23.EVT:6:0	041262a16e05	TV Coverage
+EVENT/EVENT23.EVT:19:0	c5894ce57d02	Great! A TV crew came to film us!%nWe're sure to get a lot better known.
+EVENT/EVENT24.EVT:6:0	e02f1b5dd586	Magazine Interview
+EVENT/EVENT24.EVT:19:0	e8b289cf012a	A magazine came to interview us.%nThat should be good publicity.
+EVENT/EVENT25.EVT:6:0	17662797d938	Rent Increase
+EVENT/EVENT25.EVT:19:0	fc7a4d72f160	Uh-oh! The rent is now x1.2.
+EVENT/EVENT26.EVT:6:0	db19e382fa09	Menu Trend 1
+EVENT/EVENT26.EVT:19:0	294cc0437011	Word is, Hamburg Steaks are all the rage!
+EVENT/EVENT27.EVT:6:0	dc741f8ab968	Menu Trend 2
+EVENT/EVENT27.EVT:19:0	c97e98d94a20	Word is, Omelettes are all the rage!
+EVENT/EVENT28.EVT:6:0	a9c35c1b535e	Waiter Quits
+EVENT/EVENT28.EVT:19:0	5c035b3ea77c	Oh no.%nA waiter just quit -- personal reasons.
+EVENT/EVENT29.EVT:6:0	da329db1081a	Health Inspection 2
+EVENT/EVENT29.EVT:19:0	2aacd88abd84	Health inspection.%nWe passed! Keep the place clean.
+EVENT/EVENT30.EVT:6:0	8234887e572e	Health Inspection 3
+EVENT/EVENT31.EVT:6:0	d6461d1dfa3f	Menu Trend 3
+EVENT/EVENT32.EVT:6:0	af58238e4ac9	Rank-Up Bonus 1
+EVENT/EVENT33.EVT:6:0	982faf9a4525	Rank-Up Bonus 2
+EVENT/EVENT34.EVT:6:0	3a297fdffa3b	Rank-Up Bonus 3
+EVENT/EVENT35.EVT:6:0	7cd6f2bad85c	Rank-Up Bonus 4
+EVENT/EVENT36.EVT:6:0	28c72a984165	Rank-Up Bonus 5
+EVENT/EVENT37.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/EVENT38.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/EVENT39.EVT:6:0	c2a01a4e78c2	City Mag Ranked
+EVENT/EVENT40.EVT:6:0	1400209a45ab	First City Mag No.1
+EVENT/EVENT41.EVT:6:0	bf509b972f61	City Mag No.1
+EVENT/EVENT42.EVT:6:0	626437222a83	First City Mag Ranking
+EVENT/EVENT43.EVT:6:0	abb9a8d40cdc	First Local Mag No.1
+EVENT/EVENT44.EVT:6:0	5c5e572e389d	First Local Mag Ranking
+EVENT/EVENT98.EVT:6:0	cf8cc9e00905	Best Restaurant 1
+EVENT/EVENT98.EVT:18:0	c01b8db47146	The Greatest Restaurant Of The Year!!!%nThis year's awards ceremony begins!
+EVENT/EVENT99.EVT:6:0	3edb59a48d18	Best Restaurant 2
+EVENT/EVENT99.EVT:18:0	398751d1aff2	The Greatest Restaurant Of The Year!!!%nYour restaurant has been nominated!!
+ITEM/EQUITEM/R0KIT7.ITM:12:0	3082b77bf6c0	Standard S2
+ITEM/EQUITEM/R0KIT7.ITM:13:0	25e8482840e9	Simple and space-saving.
+ITEM/EQUITEM/R0REG5.ITM:12:0	b8e8556555fa	Register-Standard
+ITEM/EQUITEM/R0REG5.ITM:13:0	effe6cdb3502	An ordinary register.
+ITEM/EQUITEM/R0WC01.ITM:13:0	25e8482840e9	Simple and space-saving.
+ITEM/EQUITEM/R0WC6.ITM:13:0	25e8482840e9	Simple and space-saving.
+ITEM/EQUITEM/R1KIT2.ITM:12:0	3e7d080fcf99	Standard 13
+ITEM/EQUITEM/R1KIT2.ITM:13:0	6da8b18734ae	A proper kitchen, standard spec.
+ITEM/EQUITEM/R1KIT8.ITM:12:0	4c68352d8660	Standard S99
+ITEM/EQUITEM/R1KIT8.ITM:13:0	94bfc0b8c88c	A compact multi-purpose kitchen.
+ITEM/EQUITEM/R1REG1.ITM:12:0	13479bc5be80	Register-PSD01
+ITEM/EQUITEM/R1REG1.ITM:13:0	8a9b991d57f0	A popular standard register.
+ITEM/EQUITEM/R1WC1.ITM:12:0	35b91e559872	Toilet-Seiryu Seven
+ITEM/EQUITEM/R1WC1.ITM:13:0	6b7a7ad5a323	Standard restroom with vanity.
+ITEM/EQUITEM/R1WC5.ITM:12:0	94e0b107d148	Toilet-Lucky-W
+ITEM/EQUITEM/R1WC5.ITM:13:0	f5937da51cc5	Standard restrooms, men's and women's.
+ITEM/EQUITEM/R1WC7.ITM:12:0	dde226adc742	Toilet-Forest39
+ITEM/EQUITEM/R1WC7.ITM:13:0	765234013f88	Trendy, space-saving standard design.
+ITEM/EQUITEM/R2KIT3.ITM:12:0	5b8a42bfe6ab	System Wood No.8
+ITEM/EQUITEM/R2KIT3.ITM:13:0	ed31c4de22cd	Fully automated, for precise control of every dish.
+ITEM/EQUITEM/R3KIT1.ITM:12:0	498fbce18880	Standard 5
+ITEM/EQUITEM/R3KIT1.ITM:13:0	afb4da2b442c	A kitchen that does what you want.%nStandard size, too.
+ITEM/EQUITEM/R3KIT4.ITM:12:0	20812b5f416e	System Brick No.1
+ITEM/EQUITEM/R3KIT4.ITM:13:0	1ea7744bbce3	Standard multi-function pro kitchen.
+ITEM/EQUITEM/R3KIT5.ITM:12:0	7e170a4061bc	Wide SS
+ITEM/EQUITEM/R3KIT5.ITM:13:0	34e71eabc9be	A spacious multi-function kitchen.
+ITEM/EQUITEM/R3KIT6.ITM:12:0	4a778633c6c7	Wide JZ
+ITEM/EQUITEM/R3KIT6.ITM:13:0	aae5dfa1c725	Top-class spacious multi-function kitchen.
+ITEM/EQUITEM/R3REG04.ITM:13:0	b4bb4b65918c	A standard register.
+ITEM/EQUITEM/R3REG2.ITM:12:0	5039b4f88e62	Register-Lovely 77
+ITEM/EQUITEM/R3REG2.ITM:13:0	24d3e1f6fc37	A simple, tasteful register.
+ITEM/EQUITEM/R3REG3.ITM:12:0	2aee4fed945f	Register-009
+ITEM/EQUITEM/R3REG3.ITM:13:0	ee37552d14f5	A top-class register.
+ITEM/EQUITEM/R3REG4.ITM:12:0	5d4c31ec0652	Register-Flat 1
+ITEM/EQUITEM/R3REG4.ITM:13:0	b4bb4b65918c	A standard register.
+ITEM/EQUITEM/R3WC2.ITM:12:0	8f26899e1005	Toilet-Forest Scent No.5
+ITEM/EQUITEM/R3WC2.ITM:13:0	f08ca52d239f	A neat, compact restroom.
+ITEM/EQUITEM/R3WC3.ITM:12:0	f1f1fff448a9	Toilet-PSD No.5
+ITEM/EQUITEM/R3WC3.ITM:13:0	3d65f05c2d43	A proper restroom with vanity.
+ITEM/EQUITEM/R4WC4.ITM:12:0	c6cabe02a593	Toilet-'Hibiki'
+ITEM/FLOOR/R0FLO12.ITM:6:0	e4c6956f6565	Dark Silhouette
+ITEM/FLOOR/R0FLO12.ITM:7:0	eef74abe0fd2	Ordinary gray carpet.
+ITEM/FLOOR/R1FLO01.ITM:6:0	94a9894c13c0	Plain Wood
+ITEM/FLOOR/R1FLO01.ITM:7:0	18e217dee775	Wooden floor.
+ITEM/FLOOR/R1FLO10.ITM:6:0	f58d38858615	Fine Cream
+ITEM/FLOOR/R1FLO10.ITM:7:0	cbc2527d086a	Classic tile floor.
+ITEM/FLOOR/R1FLO13.ITM:6:0	89b1a2633088	Blue Wind
+ITEM/FLOOR/R1FLO13.ITM:7:0	6a0d2f42d996	Fresh blue carpet.
+ITEM/FLOOR/R1FLO22.ITM:7:0	18e217dee775	Wooden floor.
+ITEM/FLOOR/R1FLO23.ITM:7:0	cbc2527d086a	Classic tile floor.
+ITEM/FLOOR/R2FLO16.ITM:6:0	a0f12add502c	Light French
+ITEM/FLOOR/R2FLO16.ITM:7:0	cc0eb8b10a63	Bright, refined checked carpet.
+ITEM/FLOOR/R2FLO19.ITM:6:0	e1a2b65df8ed	Brightness
+ITEM/FLOOR/R2FLO19.ITM:7:0	39226722d57b	Luxurious glossy floor.
+ITEM/FLOOR/R3FLO02.ITM:6:0	82c5ece4b51f	Tile Stone
+ITEM/FLOOR/R3FLO02.ITM:7:0	902256259903	Classy flagstone-style floor.
+ITEM/FLOOR/R3FLO03.ITM:6:0	223298551556	Wood Tiling
+ITEM/FLOOR/R3FLO03.ITM:7:0	a05b97b4b888	A trendy, stylish floor.
+ITEM/FLOOR/R3FLO05.ITM:6:0	ec5b14335f39	Urban Tile
+ITEM/FLOOR/R3FLO05.ITM:7:0	0e582b46d3bd	Large tiles with a trendy look.
+ITEM/FLOOR/R3FLO06.ITM:6:0	39c61e90d27b	Cool Blue
+ITEM/FLOOR/R3FLO06.ITM:7:0	0b6f1b7ed2ee	Carpet in navy and white stripes.
+ITEM/FLOOR/R3FLO07.ITM:6:0	bdbcd11b433b	Scotch Carpet
+ITEM/FLOOR/R3FLO07.ITM:7:0	c5af240a4f71	A Scottish-style carpet.
+ITEM/FLOOR/R3FLO08.ITM:6:0	e72f6ac7f175	Cream Point
+ITEM/FLOOR/R3FLO08.ITM:7:0	6368ab6ae4ca	Cream tiles with striking blue inlays.
+ITEM/FLOOR/R3FLO09.ITM:6:0	cff0c0585273	Tile Tile
+ITEM/FLOOR/R3FLO14.ITM:6:0	45517b107af4	Little Stripe
+ITEM/FLOOR/R3FLO14.ITM:7:0	6cb5a58cf564	Refined striped floor.
+ITEM/FLOOR/R3FLO17.ITM:6:0	706403aa5a85	Green Green
+ITEM/FLOOR/R3FLO17.ITM:7:0	6baa87217cb9	Fine checks. Fresh and pleasant.
+ITEM/FLOOR/R3FLO18.ITM:7:0	f140980e0b23	High-quality wooden floor.
+ITEM/FLOOR/R3FLO20.ITM:6:0	69132ae97f84	Fog White
+ITEM/FLOOR/R3FLO28.ITM:7:0	f140980e0b23	High-quality wooden floor.
+ITEM/FLOOR/R3FLO29.ITM:7:0	902256259903	Classy flagstone-style floor.
+ITEM/FLOOR/R4FLO04.ITM:6:0	dcb02def31e0	Bronze Chip
+ITEM/FLOOR/R4FLO04.ITM:7:0	5733b9d485d7	Finely woven luxury carpet.
+ITEM/FLOOR/R4FLO11.ITM:6:0	4b057b2d65cd	Tartan No.02
+ITEM/FLOOR/R4FLO11.ITM:7:0	d5107745c703	Trendy tartan carpet.
+ITEM/FLOOR/R4FLO15.ITM:6:0	6fd528442c6f	Velvet Ring
+ITEM/FLOOR/R4FLO15.ITM:7:0	d7ea4df977ff	Luxury velvet carpet.
+ITEM/FLOOR/R4FLO24.ITM:7:0	d7ea4df977ff	Luxury velvet carpet.
+ITEM/TABITEM/R0TAB01.ITM:12:0	51ef09548487	Plain White No.2
+ITEM/TABITEM/R0TAB01.ITM:13:0	9523532c21ec	Clean, simple white table set. Seats 2.
+ITEM/TABITEM/R0TAB02.ITM:12:0	1dcad9e8b0d5	Plain White No.4
+ITEM/TABITEM/R0TAB02.ITM:13:0	0914712eb1db	Clean, simple white table set. Seats 4.
+ITEM/TABITEM/R0TAB03.ITM:12:0	61626f4629aa	Plain White No.6
+ITEM/TABITEM/R0TAB03.ITM:13:0	180e9ce220c1	Clean, simple white table set. Seats 6.
+ITEM/TABITEM/R0TAB04.ITM:12:0	5c8ede508949	Stripe No.2
+ITEM/TABITEM/R0TAB04.ITM:13:0	65ce688247aa	Cute pink striped table set. Seats 2.
+ITEM/TABITEM/R0TAB05.ITM:12:0	027af41c3668	Stripe No.4
+ITEM/TABITEM/R0TAB05.ITM:13:0	016727cc264a	Cute pink striped table set. Seats 4.
+ITEM/TABITEM/R0TAB24.ITM:12:0	f70a4151db1a	Standard Brown No.1
+ITEM/TABITEM/R0TAB24.ITM:13:0	353dec99b226	Standard brown table for 1.
+ITEM/TABITEM/R0TAB25.ITM:12:0	e0ed0cb6489e	Gray Pane No.1
+ITEM/TABITEM/R0TAB25.ITM:13:0	9d2c73939bda	Gray table for 1.
+ITEM/TABITEM/R1ITM01.ITM:12:0	f7fe722319e2	Mini Palm
+ITEM/TABITEM/R1ITM01.ITM:13:0	1535d124b6df	A super-trendy potted plant.
+ITEM/TABITEM/R1ITM02.ITM:12:0	6130de372193	Tall Tree
+ITEM/TABITEM/R1ITM02.ITM:13:0	bef66f31f904	Livens up the mood a little.
+ITEM/TABITEM/R1ITM03.ITM:12:0	92051bb52434	Benjamin
+ITEM/TABITEM/R1ITM03.ITM:13:0	41bea48b11cb	A plant that makes the place trendier.
+ITEM/TABITEM/R1TAB09.ITM:12:0	5e7f400edc1b	PSD No.8-2
+ITEM/TABITEM/R1TAB09.ITM:13:0	e6d4a14536d1	So cheap! Seats 2.
+ITEM/TABITEM/R1TAB10.ITM:12:0	9f1603b0718e	PSD No.8-4
+ITEM/TABITEM/R1TAB10.ITM:13:0	69a75966ce67	Super cheap! Seats 4.
+ITEM/TABITEM/R1TAB11.ITM:12:0	a0076e820903	PSD No.8-6
+ITEM/TABITEM/R1TAB11.ITM:13:0	fc47b0a3c885	Where else is it this cheap? Seats 6.
+ITEM/TABITEM/R3ITM06.ITM:12:0	7f62e627e22b	Table Flower
+ITEM/TABITEM/R3ITM06.ITM:13:0	7c8a1131fd67	%nWorks wonders for a trendy look.
+ITEM/TABITEM/R3ITM07.ITM:12:0	3177fb1b070c	Table Flower No.2
+ITEM/TABITEM/R3ITM07.ITM:13:0	1bbdf48f1d5a	Softens a stiff mood. For overly formal shops.
+ITEM/TABITEM/R3ITM08.ITM:12:0	89748fb673f9	Round Floor Lamp
+ITEM/TABITEM/R3ITM08.ITM:13:0	41755a0dcd0b	Doesn't change the mood, but makes guests feel cozy.
+ITEM/TABITEM/R3ITM09.ITM:12:0	811eccc2688e	Block Tree
+ITEM/TABITEM/R3ITM09.ITM:13:0	5f874688c395	Makes the place feel a bit classier.
+ITEM/TABITEM/R3ITM10.ITM:12:0	5779315bb659	Block Flower
+ITEM/TABITEM/R3ITM10.ITM:13:0	b9bc934e71ad	Makes the place feel trendier.
+ITEM/TABITEM/R3ITM11.ITM:12:0	f18445552e10	Coat Rack
+ITEM/TABITEM/R3ITM11.ITM:13:0	aa136e30e943	A thoughtful touch for guests.
+ITEM/TABITEM/R3TAB06.ITM:12:0	3c9b8d71d51f	Edomaru No.2
+ITEM/TABITEM/R3TAB06.ITM:13:0	91ed299ce595	Traditional wooden table. Seats 2.
+ITEM/TABITEM/R3TAB07.ITM:12:0	ac1c1b2a880a	Edomaru No.4
+ITEM/TABITEM/R3TAB07.ITM:13:0	a86653cc8ef2	Traditional wooden table. Seats 4.
+ITEM/TABITEM/R3TAB08.ITM:12:0	e628cc1b5d06	Edomaru No.6
+ITEM/TABITEM/R3TAB08.ITM:13:0	a7397eb2c711	Traditional wooden table. Seats 6.
+ITEM/TABITEM/R3TAB12.ITM:12:0	42f62c140630	Fine Sky No.2
+ITEM/TABITEM/R3TAB12.ITM:13:0	ac470494e5b9	Classy blue-and-white table set. Seats 2.
+ITEM/TABITEM/R3TAB13.ITM:12:0	fa07a0aaf7dd	Fine Sky No.4
+ITEM/TABITEM/R3TAB13.ITM:13:0	a1c80148145d	Classy blue-and-white table set. Seats 4.
+ITEM/TABITEM/R3TAB14.ITM:12:0	8f1c5013373f	Fine Sky No.6
+ITEM/TABITEM/R3TAB14.ITM:13:0	4c527ee6e104	Classy blue-and-white table set. Seats 6.
+ITEM/TABITEM/R3TAB15.ITM:12:0	795a2573cfce	Afternoon No.2
+ITEM/TABITEM/R3TAB15.ITM:13:0	6b63ab6441da	Red tablecloth with place mats. Seats 2.
+ITEM/TABITEM/R3TAB16.ITM:12:0	e683aba5aedd	Afternoon No.4
+ITEM/TABITEM/R3TAB16.ITM:13:0	04621a856ec9	Red tablecloth with place mats. Seats 4.
+ITEM/TABITEM/R3TAB17.ITM:12:0	44ac4e09deb4	Afternoon No.6
+ITEM/TABITEM/R3TAB17.ITM:13:0	e2b19d020510	Red tablecloth with place mats. Seats 6.
+ITEM/TABITEM/R3TAB18.ITM:12:0	0f3a6aca891a	True Blue No.2
+ITEM/TABITEM/R3TAB18.ITM:13:0	19fe7828c883	Bright, trendy blue table set. Seats 2.
+ITEM/TABITEM/R3TAB19.ITM:12:0	e84aca769ba0	True Blue No.4
+ITEM/TABITEM/R3TAB19.ITM:13:0	bd89cde8bb23	Bright, trendy blue table set. Seats 4.
+ITEM/TABITEM/R3TAB20.ITM:12:0	2f182a5144a4	True Blue No.6
+ITEM/TABITEM/R3TAB20.ITM:13:0	4f9faf2cb6d6	Bright, trendy blue table set. Seats 6.
+ITEM/TABITEM/R3TAB21.ITM:12:0	b27064654f12	French Red No.2
+ITEM/TABITEM/R3TAB21.ITM:13:0	c3cc27911dff	Bright, trendy red table set. Seats 2.
+ITEM/TABITEM/R3TAB22.ITM:12:0	c6320a491667	French Red No.4
+ITEM/TABITEM/R3TAB22.ITM:13:0	db21abb72d72	Bright, trendy red table set. Seats 4.
+ITEM/TABITEM/R3TAB23.ITM:12:0	7ceaab9a3d28	French Red No.6
+ITEM/TABITEM/R3TAB23.ITM:13:0	bffacd204625	Bright, trendy red table set. Seats 6.
+ITEM/TABITEM/R3TAB26.ITM:12:0	8eb55def75f3	Italian Red
+ITEM/TABITEM/R3TAB26.ITM:13:0	8ac12e3ce72a	An elegant table for 1.
+ITEM/TABITEM/R3TAB27.ITM:12:0	e8d82e9baf24	Blue Blue
+ITEM/TABITEM/R3TAB27.ITM:13:0	a89a76b8cf25	A trendy table for 1.
+ITEM/TABITEM/R3TAB28.ITM:12:0	5b1ba9dcf9bc	Oedo No.1
+ITEM/TABITEM/R3TAB28.ITM:13:0	8bec459aaf06	A rustic table for 1.
+ITEM/TABITEM/R3TAB29.ITM:12:0	e8db1c264822	Plane No.1
+ITEM/TABITEM/R3TAB29.ITM:13:0	40adbdddc564	A noble, graceful table for 1.
+ITEM/TABITEM/R4ITM04.ITM:12:0	c917817ad9a1	Creator's Statue
+ITEM/TABITEM/R4ITM04.ITM:13:0	b634268fa128	A statue carved from ultra-luxury miracle stone. All class, but not trendy.
+ITEM/TABITEM/R4ITM05.ITM:12:0	e40a6a43b0da	Creator's Gold Statue
+ITEM/TABITEM/R4ITM05.ITM:13:0	285fb4180053	A statue made of gold.%nUnbeatably trendy, but no class.
+ITEM/WALL1/R0WA110.ITM:9:0	760bd7cc888a	Champs Elysees
+ITEM/WALL1/R0WA110.ITM:10:0	6904a6d9be8f	Blue awnings and bright windows. Fresh.
+ITEM/WALL1/R1WA104.ITM:9:0	5d723b2cfe81	Brick Road
+ITEM/WALL1/R1WA104.ITM:10:0	753fea2bdea6	Classic stone wall. Doesn't feel upscale.
+ITEM/WALL1/R2WA103.ITM:9:0	082c0bcd386a	Glass Wood
+ITEM/WALL1/R2WA103.ITM:10:0	24f4c394da0e	Big windows and wood. Very cozy.
+ITEM/WALL1/R2WA107.ITM:9:0	41723d215368	Provence
+ITEM/WALL1/R2WA107.ITM:10:0	bf3fa494c576	Wood-framed windows and painted walls.
+ITEM/WALL1/R2WA109.ITM:9:0	e9d8ee928c78	Castle
+ITEM/WALL1/R2WA109.ITM:10:0	edc0f3725cef	Church-style wall. Note the grass at its foot.
+ITEM/WALL1/R2WA117.ITM:9:0	554df09fac22	Rocks
+ITEM/WALL1/R2WA117.ITM:10:0	7851fb9e5618	Big glass panes and stone. A very trendy front.
+ITEM/WALL1/R2WA120.ITM:9:0	4486ea1ec435	Blue Sky
+ITEM/WALL1/R2WA120.ITM:10:0	0598d9309f8f	A front in fresh white and blue.
+ITEM/WALL1/R3WA101.ITM:9:0	b6e1da09d231	Mediterranean
+ITEM/WALL1/R3WA101.ITM:10:0	933974684381	Cream-yellow plaster with brick.
+ITEM/WALL1/R3WA105.ITM:9:0	593905b31972	Austria
+ITEM/WALL1/R3WA105.ITM:10:0	790f53d1a1ec	An Austrian-style front.
+ITEM/WALL1/R3WA106.ITM:9:0	251b6dc80baf	Urban Glass
+ITEM/WALL1/R3WA106.ITM:10:0	a2e280d351db	Urban mix of metal and frosted glass.
+ITEM/WALL1/R3WA111.ITM:9:0	dd8cec25e950	Glassy Metal
+ITEM/WALL1/R3WA111.ITM:10:0	a19a2b8ddc84	Frosted glass and aluminum.
+ITEM/WALL1/R3WA112.ITM:9:0	c2647be51542	Light Brown
+ITEM/WALL1/R3WA112.ITM:10:0	1cf1f155cfd8	An elegant design rich in wood.
+ITEM/WALL1/R3WA113.ITM:9:0	716c9f27e596	Light Orange
+ITEM/WALL1/R3WA113.ITM:10:0	2cbacf6aefbd	Vivid orange wall with white lines.
+ITEM/WALL1/R3WA114.ITM:9:0	bd9cda10d825	Hollanel
+ITEM/WALL1/R3WA114.ITM:10:0	82c4b54a2be2	Dutch style: painted walls accented with wood.
+ITEM/WALL1/R3WA116.ITM:9:0	e1a2b65df8ed	Brightness
+ITEM/WALL1/R3WA116.ITM:10:0	58c131aa521b	Luxury tiles with an urban air.
+ITEM/WALL1/R3WA118.ITM:9:0	27cb9064cc49	St. Paul
+ITEM/WALL1/R3WA118.ITM:10:0	31712c548097	A perfect match of brick and ivy.
+ITEM/WALL1/R3WA119.ITM:9:0	ff1d56ced80f	Napoli Cafe
+ITEM/WALL1/R3WA119.ITM:10:0	4005a3358dd8	Bright, vivid, very trendy colors.
+ITEM/WALL1/R4WA108.ITM:9:0	1739d618c1c0	Mansion Brick
+ITEM/WALL1/R4WA108.ITM:10:0	90fd60c0f7da	A classy wall of stacked stone.
+ITEM/WALL1/R4WA115.ITM:9:0	927069ed4408	Paris No.1
+ITEM/WALL1/R4WA115.ITM:10:0	c452d8cd8aba	Red awnings and brick create a classy feel.
+ITEM/WALL2/R0WA212.ITM:10:0	f9fc5c6652d4	P-2100
+ITEM/WALL2/R0WA212.ITM:11:0	693263cc7657	Printed wallpaper between wooden posts.
+ITEM/WALL2/R0WA217.ITM:10:0	463008e32773	P-3000
+ITEM/WALL2/R0WA217.ITM:11:0	7fe5b5f992a1	Friendly printed wallpaper.
+ITEM/WALL2/R1WA201.ITM:10:0	ded3a8c9d129	Simple Wood
+ITEM/WALL2/R1WA201.ITM:11:0	5bff48442a08	A classic wall of bright plaster and wood.
+ITEM/WALL2/R1WA203.ITM:10:0	fce9bc6b4680	Milky Wall
+ITEM/WALL2/R1WA203.ITM:11:0	8a61f7305e78	Spotlit white walls. Simple and clean.
+ITEM/WALL2/R1WA205.ITM:10:0	6088ab9499ac	Cafe No.3
+ITEM/WALL2/R1WA205.ITM:11:0	bfe47538a899	Elegant wood for a calm, warm mood.
+ITEM/WALL2/R3WA202.ITM:10:0	1cd9aca1618e	Cafe No.1
+ITEM/WALL2/R3WA202.ITM:11:0	b8d299104c33	A sculpted 3D wall.
+ITEM/WALL2/R3WA204.ITM:10:0	ea929ef2e494	Stone Edge
+ITEM/WALL2/R3WA204.ITM:11:0	58d6eb3e8e5f	Castle-style stone wall.
+ITEM/WALL2/R3WA206.ITM:10:0	f33ad30b4bfe	Gray Arch
+ITEM/WALL2/R3WA206.ITM:11:0	2269362d48a8	Elegant wooden arches add class.
+ITEM/WALL2/R3WA207.ITM:10:0	38661e9ae43c	Urban Choke
+ITEM/WALL2/R3WA207.ITM:11:0	1d5ce21f8023	3D geometric patterns.
+ITEM/WALL2/R3WA208.ITM:10:0	6c1ebbc4384d	Miller & Board
+ITEM/WALL2/R3WA208.ITM:11:0	ceb2cbc6e3d0	Mirrors set in bright wood. Very trendy.
+ITEM/WALL2/R3WA209.ITM:10:0	3790f183be87	Brown Orange
+ITEM/WALL2/R3WA209.ITM:11:0	3fda88181265	Lots of spotlights for a classy mood.
+ITEM/WALL2/R3WA210.ITM:10:0	407ea63b8a18	Beach Stone
+ITEM/WALL2/R3WA210.ITM:11:0	4cdda38585f9	Spanish-style stone wall.
+ITEM/WALL2/R3WA211.ITM:10:0	22ad979c2254	Cool Gray
+ITEM/WALL2/R3WA211.ITM:11:0	b19360badede	Super-cool concrete wall.
+ITEM/WALL2/R3WA213.ITM:10:0	d17c5e35dcec	Green Forest
+ITEM/WALL2/R3WA213.ITM:11:0	d5753a9a221c	Clean white walls with vivid wooden posts. Beautiful.
+ITEM/WALL2/R3WA214.ITM:10:0	ad8b81096860	Brick No.1
+ITEM/WALL2/R3WA214.ITM:11:0	ab665d6ef6a6	Brick wall with a calm mood.
+ITEM/WALL2/R3WA215.ITM:10:0	805e1a9b50fd	Light Metal
+ITEM/WALL2/R3WA215.ITM:11:0	1e18f72b7f36	Cool aluminum panels with long slits.
+ITEM/WALL2/R3WA216.ITM:10:0	9e3440071c38	Simple White
+ITEM/WALL2/R3WA216.ITM:11:0	f381e1f971ea	Spotlit white walls. Trendy and cool.
+ITEM/WALL2/R3WA218.ITM:10:0	e6478a698761	Orient Brown
+ITEM/WALL2/R3WA218.ITM:11:0	8089f299f079	Fine mahogany paneling. A solid, heavy wall.
+ITEM/WALL2/R3WA219.ITM:10:0	246bfb3d4d0e	Summer White
+ITEM/WALL2/R3WA219.ITM:11:0	e07105bb5f16	Plain wood and wallpaper. Refined.
+ITEM/WALL2/R3WA220.ITM:10:0	f7d41ba6b4d5	Gray Museum
+ITEM/WALL2/R3WA220.ITM:11:0	17c115a238df	Spotlit murals with a 3D build.
+MENU/MENU1.MCL:1:0	7798ec7775d8	Alcohol
+MENU/MENU1.MCL:3:0	767aac6d6e84	Hamburg Steaks
+MENU/MENU1.MCL:4:0	1a5712f52b77	Meat Dishes
+MENU/MENU1.MCL:7:0	5ae86498b43d	Gratin/Doria
+MENU/MENU1.MCL:8:0	069188792aef	Rice Dishes
+MENU/MENU1.MCL:10:0	48bd8cd8424d	Dream Dishes
+MENU/MENU1.MCL:11:0	de23393c716c	Specials
+MENU/MENU1.MCL:12:0	27e522b68c78	Others
+MENU/J1/R0J1-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+MENU/J1/R0J1-02.MEN:10:0	8b7be44f2f6d	Red Wine
+MENU/J1/R0J1-03.MEN:10:0	af96d0bfdb96	White Wine
+MENU/J11/R3J11-06.MEN:10:0	7695db8e70b6	Mystery Dish
+MENU/J11/R4J11-02.MEN:10:0	7877148fce28	Chef's Special Fry
+MENU/J11/R4J11-03.MEN:10:0	403409890c1d	Chef's Special Pilaf
+MENU/J11/R4J11-05.MEN:10:0	6f363528e160	Chef's Potage
+MENU/J11/R4J11-07.MEN:10:0	42a5d22babd5	Legendary Dish
+MENU/J12/R0J12-04.MEN:10:0	faf45e10675c	Sandwich
+MENU/J12/R1J12-02.MEN:10:0	25300d20dbf0	Beef Stew
+MENU/J12/R3J12-01.MEN:10:0	eac0866930fb	Cabbage Rolls
+MENU/J12/R3J12-03.MEN:10:0	7c87b771566d	Strawberries and Cream
+MENU/J12/R3J12-05.MEN:10:0	52a7e1293d90	Seafood Pizza
+MENU/J12/R3J12-06.MEN:10:0	8230706d71f2	Combination Pizza
+MENU/J2/R0J2-01.MEN:10:0	a65c06fe4589	Hot Coffee
+MENU/J2/R0J2-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+MENU/J2/R0J2-05.MEN:10:0	02dcf8307f14	Black Tea
+MENU/J2/R1J2-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+MENU/J2/R1J2-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+MENU/J2/R3J2-06.MEN:10:0	7d81124140ec	Mixed Juice
+MENU/J3/R0J3-01.MEN:10:0	c06bfd18d674	Classic Hamburg Steak
+MENU/J3/R1J3-02.MEN:10:0	1c05e8991eed	Cheese Hamburg Steak
+MENU/J3/R1J3-03.MEN:10:0	2f68e313f2de	German Hamburg Steak
+MENU/J3/R2J3-04.MEN:10:0	1f76c57ff735	Daikon Hamburg Steak
+MENU/J3/R2J3-05.MEN:10:0	bbb10121404d	Pumpkin Hamburg Steak
+MENU/J3/R3J3-06.MEN:10:0	ebdedaf5257f	Tomato Hamburg Steak
+MENU/J3/R3J3-07.MEN:10:0	28b81a741218	Mushroom Hamburg Steak
+MENU/J3/R3J3-08.MEN:10:0	2375519c21af	Hamburg and Fried Shrimp
+MENU/J4/R0J4-03.MEN:10:0	17a4fcbb5959	Sirloin Steak
+MENU/J4/R1J4-05.MEN:10:0	fb324d625867	Roast Beef
+MENU/J4/R1J4-07.MEN:10:0	b04611c358e4	Ginger Pork
+MENU/J4/R3J4-01.MEN:10:0	5af0acb7a518	Herb Roast Chicken
+MENU/J4/R3J4-02.MEN:10:0	b15bb99d347b	Short Ribs in Red Wine
+MENU/J4/R3J4-04.MEN:10:0	01331f9e0255	Chicken Saute
+MENU/J4/R3J4-06.MEN:10:0	7699f93e30bd	Oven-Roasted Lamb
+MENU/J5/R0J5-02.MEN:10:0	4ea9cec94eb4	Spaghetti Meat Sauce
+MENU/J5/R1J5-01.MEN:10:0	407f6801cd93	Napolitan Spaghetti
+MENU/J5/R1J5-06.MEN:10:0	acc29e46cdae	Salmon Lasagna
+MENU/J5/R3J5-03.MEN:10:0	bfa28038a4df	Sausage Spinach Pasta
+MENU/J5/R3J5-04.MEN:10:0	3c6bd45d6caa	Linguine Vongole
+MENU/J5/R3J5-05.MEN:10:0	7bf5092b9832	Tomato Spaghettini
+MENU/J5/R3J5-07.MEN:10:0	9d1b4ea58536	Squid Ink Spaghetti
+MENU/J5/R3J5-08.MEN:10:0	0daf60a8a078	Spinach Cheese Pasta
+MENU/J5/R3J5-09.MEN:10:0	afa57d899d20	Fresh Tomato Fettuccine
+MENU/J5/R3J5-10.MEN:10:0	20c00a2e8e20	Japanese-Style Pasta
+MENU/J5/R3J5-11.MEN:10:0	73ddc41f7e0b	Spicy Seafood Pasta
+MENU/J5/R3J5-12.MEN:10:0	152d2ef716bb	Natto Spaghetti
+MENU/J5/R3J5-13.MEN:10:0	eccff8106060	Pasta Primavera
+MENU/J6/R0J6-06.MEN:10:0	9f145c86b4b4	Beef Croquettes
+MENU/J6/R1J6-05.MEN:10:0	18886cbe24f3	Fried Cod
+MENU/J6/R2J6-01.MEN:10:0	a7438ae7558a	Fried Shrimp
+MENU/J6/R2J6-03.MEN:10:0	3bf2009450df	Pork Loin Cutlet
+MENU/J6/R3J6-02.MEN:10:0	4002f7f747dd	Crab Cream Croquettes
+MENU/J6/R3J6-04.MEN:10:0	2f21765da2a4	Minced Meat Cutlet
+MENU/J6/R3J6-07.MEN:10:0	ed97c3587530	Fried Oysters
+MENU/J6/R3J6-08.MEN:10:0	eb7575796064	Fried Pork Ribs
+MENU/J6/R3J6-09.MEN:10:0	9785d36b907d	Fried Crab and Shrimp
+MENU/J6/R3J6-10.MEN:10:0	0b2df7edbfe1	Seafood Fry Trio
+MENU/J6/R3J6-11.MEN:10:0	9279d868d761	Pork Fillet Cutlet
+MENU/J7/R0J7-05.MEN:10:0	d583cd9d79ff	Macaroni Gratin
+MENU/J7/R1J7-01.MEN:10:0	2d8b9e2d2373	Meat Doria
+MENU/J7/R2J7-08.MEN:10:0	87a2e489033d	Vegetable Gratin
+MENU/J7/R3J7-02.MEN:10:0	1bfde83ed13c	Chicken Doria
+MENU/J7/R3J7-03.MEN:10:0	3144ae5a5f45	Shrimp Gratin
+MENU/J7/R3J7-04.MEN:10:0	c16d2fb75004	Shrimp Doria
+MENU/J7/R3J7-06.MEN:10:0	1f3811cc9967	Seafood Doria
+MENU/J7/R3J7-07.MEN:10:0	6a54339f1880	Dragon King Gratin
+MENU/J8/R0J8-01.MEN:10:0	4e22d789fb89	Omelettes
+MENU/J8/R0J8-09.MEN:10:0	925b2afb941d	Pork Curry
+MENU/J8/R1J8-03.MEN:10:0	493b01a363cc	Hayashi Rice
+MENU/J8/R1J8-05.MEN:10:0	6e4f685cc37d	Chicken Rice
+MENU/J8/R2J8-02.MEN:10:0	93fd2c3a465e	Hayashi Omelette Rice
+MENU/J8/R2J8-11.MEN:10:0	51d9330a3919	Beef Curry
+MENU/J8/R3J8-04.MEN:10:0	13a0c13b3e48	Cheese Omelette Rice
+MENU/J8/R3J8-08.MEN:10:0	b09709575f12	Pork Cutlet Curry
+MENU/J8/R3J8-10.MEN:10:0	23f7daf4a865	Vegetable Curry
+MENU/J8/R3J8-12.MEN:10:0	daf343f1d14c	Curry Omelette Rice
+PERSON/COOK/COOK01.PSN:37:0	1a5712f52b77	Meat Dishes
+PERSON/COOK/COOK02.PSN:37:0	ce63e3d14f77	Fried Foods
+PERSON/COOK/COOK02.PSN:38:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK03.PSN:37:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK03.PSN:38:0	57a5af33530c	Meat Dishes
+PERSON/COOK/COOK04.PSN:37:0	5ae86498b43d	Gratin/Doria
+PERSON/COOK/COOK05.PSN:38:0	767aac6d6e84	Hamburg Steaks
+PERSON/COOK/COOK06.PSN:37:0	767aac6d6e84	Hamburg Steaks
+PERSON/COOK/COOK07.PSN:31:0	ce63e3d14f77	Fried Foods
+PERSON/COOK/COOK08.PSN:32:0	7290cc53d340	None
+PERSON/COOK/COOK09.PSN:19:0	c45327acd119	I loooove the cooking. OH! MAMMA MIA! Now is inter-na-tio-nal times. OK?
+PERSON/COOK/COOK09.PSN:31:0	6ebec508cf0e	Everything
+PERSON/COOK/COOK09.PSN:32:0	6ebec508cf0e	Everything
+PERSON/COOK/COOK10.PSN:19:0	c4e1805d4bdd	I got into cooking while working part-time at a restaurant. I'm not good at frying, but nobody beats me at rice dishes!
+PERSON/COOK/COOK10.PSN:31:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK10.PSN:32:0	ce63e3d14f77	Fried Foods
+PERSON/COOK/COOK11.PSN:19:0	263368d79123	I live to make Hamburg Steak! Ha! Ha! Ha! I'm pretty good at other dishes too.%nBut I can't do fried food.
+PERSON/COOK/COOK11.PSN:37:0	83f66db24246	Hamburg Steaks
+PERSON/COOK/COOK11.PSN:38:0	58bd2a0eb62b	Fried Foods
+PERSON/COOK/COOK12.PSN:37:0	57a5af33530c	Meat Dishes
+PERSON/COOK/COOK13.PSN:19:0	b7776bb25d26	My kid's off to college, so I need to earn some tuition money. Don't judge me by my looks! My cooking is seriously delicious. Leave the rice dishes to me!
+PERSON/COOK/COOK13.PSN:37:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK13.PSN:38:0	83f66db24246	Hamburg Steaks
+PERSON/COOK/COOK14.PSN:19:0	b4c835b3984f	With me here, you can relax. What a restaurant needs most is class.%nMy specialty? I've mastered every kind of dish. Ho ho ho! So I'll be wanting a higher wage.
+PERSON/COOK/COOK14.PSN:37:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK14.PSN:38:0	83f66db24246	Hamburg Steaks
+PERSON/COOK/COOK15.PSN:37:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK15.PSN:38:0	1a5712f52b77	Meat Dishes
+PERSON/COOK/COOK16.PSN:38:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK17.PSN:19:0	c88c666f993e	I was an ordinary office worker, and cooking was my hobby. At my age, I want to see what being a chef is like. Oh, right! I can make anything except Hamburg Steak.
+PERSON/COOK/COOK17.PSN:37:0	ce63e3d14f77	Fried Foods
+PERSON/COOK/COOK17.PSN:38:0	83f66db24246	Hamburg Steaks
+PERSON/COOK/COOK18.PSN:37:0	5ae86498b43d	Gratin/Doria
+PERSON/COOK/COOK18.PSN:38:0	83f66db24246	Hamburg Steaks
+PERSON/COOK/COOK19.PSN:37:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK19.PSN:38:0	83f66db24246	Hamburg Steaks
+PERSON/COOK/COOK20.PSN:38:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK21.PSN:19:0	3ea4b1f57d8e	I'm young, but I've got drive to spare.%nI worked at a specialty restaurant, so Hamburg Steak is my strong point.
+PERSON/COOK/COOK21.PSN:37:0	83f66db24246	Hamburg Steaks
+PERSON/COOK/COOK22.PSN:32:0	58bd2a0eb62b	Fried Foods
+PERSON/COOK/COOK23.PSN:19:0	1dd6404d3856	I've really studied gratins and doria. Rice dishes, not so much. Oh, and I'm pretty cheerful, so fitting in won't be a problem!
+PERSON/COOK/COOK23.PSN:31:0	5ae86498b43d	Gratin/Doria
+PERSON/COOK/COOK23.PSN:32:0	d4f034db9800	Rice Dishes
+PERSON/COOK/COOK24.PSN:19:0	53e3136686bc	Home cooking is my specialty! I can do a bit of fried food and that sort of thing too. Oh! But I can't make Hamburg Steak.
+PERSON/COOK/COOK24.PSN:31:0	ce63e3d14f77	Fried Foods
+PERSON/COOK/COOK24.PSN:32:0	b15bf9a2e24a	Hamburg Steaks
+PERSON/COOK/COOK25.PSN:19:0	635df61d9a40	My father is a Korean chef, so I've had a kitchen knife in my hand since I was little. Leave the rice dishes to me. But I can't do fried food.
+PERSON/COOK/COOK25.PSN:31:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK25.PSN:32:0	ce63e3d14f77	Fried Foods
+PERSON/COOK/COOK26.PSN:31:0	069188792aef	Rice Dishes
+PERSON/COOK/COOK26.PSN:32:0	7290cc53d340	None
+PERSON/WAITER/WAIT01.PSN:19:0	fa333d081165	I may be a little slow, but I really love serving customers.%nMy friends say being around me feels like world peace.%nNice to meet you!
+PERSON/WAITER/WAIT02.PSN:19:0	171c4f961178	I'm a perfectionist, so people often think I'm stubborn. But that's just me holding myself to a standard. Nice to meet you!
+PERSON/WAITER/WAIT03.PSN:19:0	5f186ff2f39f	I play in a band. People call me rough sometimes, but I work fast and I get the job done right.
+PERSON/WAITER/WAIT04.PSN:19:0	99875d4c5928	I've always done part-time jobs. I love sports too.%nNice to meet you!
+PERSON/WAITER/WAIT05.PSN:19:0	23a38ed5ba56	A Western-style restaurant? Not bad. Work hard and you can make good money!%nHa ha ha!
+PERSON/WAITER/WAIT06.PSN:19:0	37ec29be8466	I'm divorced and it's just me and my son now, so I can take more hardship than most. I really want this job, and I'll work hard. Nice to meet you!
+PERSON/WAITER/WAIT07.PSN:19:0	822bd8e17db4	I love jigsaw puzzles and strategy games, so I tend to look at things from every angle. Serving customers is a matter of strategy too... Mind you, I've never done this kind of work.
+PERSON/WAITER/WAIT08.PSN:19:0	0e6d71446844	Honestly, I quit my last job because my boss and I didn't see eye to eye. Why am I applying... how to put it? My philosophy is to respect others and listen to the customer.
+PERSON/WAITER/WAIT11.PSN:19:0	47a6ecec3dd6	I think I'm a fairly easygoing person.%nI love chatting with people, so I think this kind of work suits me. I look forward to working with you.
+PERSON/WAITER/WAIT14.PSN:19:0	a8c2b6fcaad2	I'm out of work right now and looking for a job that suits me. I've always wanted to try a job serving customers, so I'll give it my all. Nice to meet you.
+PERSON/WAITER/WAIT20.PSN:19:0	e25983b923e7	Me? I'm pretty strict. I can't stand anything not done properly. So I work fast, and I think I'd be good at this.
+PERSON/WAITER/WAIT21.PSN:19:0	fc5c43437bf6	I take everything seriously, and I'm a steady worker! Nice to meet you!
+PERSON/WAITER/WAIT22.PSN:19:0	f5e58ec7ed6c	I've always been an athlete. I'm not always great at small talk, but nobody beats me for speed. Nice to meet you!
+PERSON/WAITER/WAIT23.PSN:19:0	c7472670c6ff	I teach at a cram school. But kids these days are such brats that I want a new job. Waiter? No problem! This'll be a piece of cake!
+PERSON/WAITER/WAIT24.PSN:19:0	cc7830c6800d	Hi! I saw your help-wanted ad next to the convenience store. I love meeting all kinds of people. Nice to meet you!
+PERSON/WAITER/WAIT25.PSN:19:0	4f4734aa2bad	My hobby is the violin. But while working on myself lately, I realized what I really want is to serve customers. Please give me the chance, if you can.
+PERSON/WAITER/WAIT26.PSN:19:0	610fec79f5e6	I worked for a newspaper, but quit because of the crazy hours. I'm used to charging through press scrums, and I'm one of the fastest in the business. Nice to meet you!
+PERSON/WAITER/WAIT28.PSN:19:0	01be70f1dddb	Hello! Being a waiter sounds like fun! I'll work hard.
+PERSON/WAITER/WAIT29.PSN:19:0	ba2105c65cff	I come from a family of dentists, so I tried hard to become one too. But I wasn't cut out for it, and I can't face my father. So I hope to find a new world here.
+PERSON/WAITER/WAIT31.PSN:19:0	83f4ae77be41	I learned the local cooking while studying in Europe. But I'd still rather be a waiter than a cook. Nice to meet you.
+PERSON/WAITER/WAIT33.PSN:19:0	2ff6fcc4d56d	Me? I've never had a job. I only came because my parents told me to stop lazing around at home. You think I'm useless, right? Whatever, I don't want to work anyway.
+PERSON/WAITER/WAIT34.PSN:19:0	18c373670d26	I've always been a jazz singer at a club in Ginza. But lately my voice seems to be slipping, so I thought I'd try being a waiter.
+PERSON/WAITER/WAIT35.PSN:19:0	eead2db1cb71	Ah! I used to work at the ward office. Oh! So boring! Ha! Ha! Ha! Yeah, really boring. So my coworkers and I decided to quit. I hope this job adds a little fun to my life.
+PERSON/WAITER/WAIT36.PSN:19:0	ab059c381011	In college I was conductor and president of the band club. I'm the type who gives everything 100 percent. Nice to meet you! Oh, and I'm really quick on my feet!
+PERSON/WAITER/WAIT37.PSN:19:0	0c8b8a6ca203	I was a waiter at a top restaurant in Ginza. I didn't get along with my boss, so I just quit. I hope your restaurant is worth my effort. But my hourly rate is high!
+PERSON/WAITER/WAIT38.PSN:19:0	d5482f93e05f	I've done all sorts of jobs, but this is my first time in the restaurant business. I've been a cram school teacher and a wedding MC, so I'm confident with customers.
+PERSON/WAITER/WAIT39.PSN:19:0	b0ef93241c12	I usually help my mom with the housework at home. But I can't go on like this, so I want to find a job. Oh! I'm very good with people! Nice to meet you.
+SOUNDS/BGM/MUSIC.BCL:5:0	0e01ee43f6a9	Mellow 2
+SOUNDS/BGM/MUSIC.BCL:6:0	a7e43919248e	Classical 1
+SOUNDS/BGM/MUSIC.BCL:7:0	382f667a0fa5	Classical 2
+SOUNDS/BGM/MUSIC.BCL:8:0	68eef7ca846c	Tropical 1
+SOUNDS/BGM/MUSIC.BCL:9:0	7095db201c94	Dream Bistro
+SOUNDS/BGM/MUSIC.BCL:10:0	9176604c4794	Pop
+SOUNDS/BGM/MUSIC.BCL:11:0	69ff355daee5	Mood Ballad
+SOUNDS/BGM/MUSIC.BCL:12:0	613938781d15	Tropical 2
+SOUNDS/BGM/MUSIC.BCL:13:0	82176295b5f0	Rock 1
+SOUNDS/BGM/MUSIC.BCL:14:0	cf23d37bb09a	Rock 2
+SOUNDS/BGM/MUSIC.BCL:15:0	6bb61c4dfb67	Jazz
+SPOT/LOCAL.MAG:14:0	6cd9593e7c00	Heave-Ho Shokudo
+SPOT/LOCAL.MAG:15:0	0ff822366f66	Shinisedo
+SPOT/LOCAL.MAG:16:0	594e8e9aa3fb	The German
+SPOT/LOCAL.MAG:18:0	1059d8e3d04e	Koryori Wada
+SPOT/LOCAL.MAG:19:0	e42edd0206bc	Mari's Yakitori
+SPOT/LOCAL.MAG:20:0	0ca4848e4b7f	Luna Sea-do
+SPOT/LOCAL.MAG:21:0	2dcbebdc09da	Heiheiken
+SPOT/LOCAL.MAG:23:0	1b1fd3aaafbc	Mouthwatering-do
+SPOT/LOCAL.MAG:25:0	f36b21c3f658	McDanold's
+SPOT/LOCAL.MAG:27:0	75d4ce643111	The Original Restaurant
+SPOT/LOCAL.MAG:28:0	2d7e010a9f94	Beard Lee's Pork Rice
+SPOT/LOCAL.MAG:30:0	630438911be1	Western Breeze
+SPOT/LOCAL.MAG:31:0	544ecd56fcac	Giant Steak
+SPOT/LOCAL.MAG:32:0	1832c22e2ca9	Blue House Restaurant
+SPOT/LOCAL.MAG:33:0	79220f653a71	Restaurant Kiri
+SPOT/LOCAL.MAG:34:0	da805fbe08ce	Yamanakatei
+SPOT/LOCAL.MAG:35:0	74b21375d2e8	Cooking King
+SPOT/LOCAL.MAG:36:0	fd8721881a1d	Gyoza Sakichi
+SPOT/LOCAL.MAG:37:0	0abf8b4db3b4	Diamond Shokudo
+SPOT/LOCAL.MAG:38:0	bfca90b948d3	Russian Food Bagovsky
+SPOT/LOCAL.MAG:39:0	983d74ef2a95	Vitamin Gekiretsuken
+SPOT/LOCAL.MAG:40:0	c13a608dec8e	Koimo's Place
+SPOT/LOCAL.MAG:41:0	8d20f49ce817	Old Lee's Patties
+SPOT/LOCAL.MAG:43:0	3097f24c7a30	Cafe Gekiga Year One
+SPOT/LOCAL.MAG:44:0	8716a60a7d29	Ganko Ramen
+SPOT/LOCAL.MAG:46:0	e9e1aa980dd5	Literati Cafe Gakurai
+SPOT/LOCAL.MAG:47:0	3a463f7ac90c	Domi-Nope's Pizza
+SPOT/LOCAL.MAG:48:0	bb7628823920	Quick Fry-ken
+SPOT/LOCAL.MAG:49:0	b22d6fb79650	Guts Cuisine
+SPOT/LOCAL.MAG:50:0	e16992b9a479	Hana Shokudo
+SPOT/LOCAL.MAG:52:0	2eaa02baf215	Kaijoten
+SPOT/LOCAL.MAG:53:0	27561c0af500	Mamma Mia Pasta
+SPOT/SPOT1.MAG:14:0	6cc86352026c	Restaurant Sei
+SPOT/SPOT1.MAG:15:0	60f412c22ce1	Happy-tei
+SPOT/SPOT1.MAG:16:0	6c5ca34f5c4d	Koharu's Kitchen
+SPOT/SPOT1.MAG:17:0	c1e986d2979a	Shiohama Spaghetti
+SPOT/SPOT1.MAG:18:0	ebf6a22d4ed5	Reiro
+SPOT/SPOT1.MAG:21:0	f3398882cc1a	Restaurant Thank You
+SPOT/SPOT1.MAG:23:0	813481461e44	Stubborn Old Man's Place
+SPOT/SPOT1.MAG:24:0	ab1eb74487e8	Restaurant Grace
+SPOT/SPOT1.MAG:25:0	a5eccc85bff8	Saifuken
+SPOT/SPOT1.MAG:26:0	6b16cb5db4c1	Izakaya Dozaemon
+SPOT/SPOT1.MAG:28:0	0b0c7fec37f0	Little Deep-Fry Witch
+SPOT/SPOT1.MAG:29:0	d225fcd757a1	New Century Restaurant
+SPOT/SPOT1.MAG:30:0	9d79b8b3f607	Sweet Coffee House
+SPOT/SPOT1.MAG:33:0	bf0c0cca3297	Authentic Gourmet
+SPOT/SPOT1.MAG:36:0	b18921139382	Old Huang's Beef Noodles
+SPOT/SPOT1.MAG:39:0	b0372704bf63	Shocxx Shokudo
+SPOT/SPOT1.MAG:40:0	b242b050e8a5	Teishoku Player
+SPOT/SPOT1.MAG:42:0	d820d6aa6420	Ippatsutei
+SPOT/SPOT1.MAG:45:0	3b5df4f0e4d7	Teishoku Koban
+SPOT/SPOT1.MAG:46:0	fd0bdf0dc0a9	Kushiyakitei
+SPOT/SPOT1.MAG:48:0	ce86e7645a0a	Black Rose Hall
+SPOT/SPOT1.MAG:50:0	1b64406adad0	European Cuisine Madam
+SPOT/SPOT1.MAG:51:0	2f83fb632c1e	Buongiorno Mediterranean
+SPOT/SPOT1.MAG:53:0	5c20b67b0087	Russian Food Truckovsky
+SPOT/SPOT10.MAG:15:0	3f9360eefb8c	Popeye the Sailor
+SPOT/SPOT10.MAG:16:0	969b4ca7fa10	Bistro Horai
+SPOT/SPOT10.MAG:17:0	df1446ecdbb6	21st Century Restaurant
+SPOT/SPOT10.MAG:21:0	3b173e6bcdbb	Planet Hollyhouse
+SPOT/SPOT10.MAG:23:0	cbf3f870b5cf	Kawamura Shokudo
+SPOT/SPOT10.MAG:26:0	4937d314006e	Bimido
+SPOT/SPOT10.MAG:29:0	c9a5bf9ec535	Rainbow Restaurant
+SPOT/SPOT10.MAG:32:0	11cc0e48c545	Tobita Diner
+SPOT/SPOT10.MAG:33:0	08f3a6852d33	Ogawa Seiyoken
+SPOT/SPOT10.MAG:34:0	4346c50addf2	America-ya
+SPOT/SPOT10.MAG:35:0	38d7b4b75d45	Nordic Gourmet Helsinki
+SPOT/SPOT10.MAG:36:0	ac86f9fc8750	Toyodo
+SPOT/SPOT10.MAG:39:0	e67787f85320	Tokyoken
+SPOT/SPOT10.MAG:40:0	4ca4a86e9048	Korean Ryotei
+SPOT/SPOT10.MAG:41:0	93b66e76bd49	Little Tsai's Place
+SPOT/SPOT10.MAG:43:0	23a6afa7c04c	Yoro-no-Ryu
+SPOT/SPOT10.MAG:44:0	1c225eb0aa13	Yuyakedo
+SPOT/SPOT10.MAG:45:0	309e4ad4db87	Cafe Umi
+SPOT/SPOT10.MAG:48:0	1bf7205557f7	St. Mary
+SPOT/SPOT10.MAG:49:0	e8c11bc10ea7	Nightclub
+SPOT/SPOT10.MAG:50:0	1752384071b8	Kowloon-ken
+SPOT/SPOT10.MAG:51:0	821de7f46093	Tomato Empire
+SPOT/SPOT10.MAG:52:0	f386a7fe5fc2	Kiddie Shokudo
+SPOT/SPOT10.MAG:53:0	a54c75a03126	Restaurant Onodera
+SPOT/SPOT11.MAG:6:0	c38633953a22	Gourmetism
+SPOT/SPOT11.MAG:14:0	1de6c5d88eb2	House Husband's House
+SPOT/SPOT11.MAG:17:0	51d3fcea7f46	Washoku Edokko
+SPOT/SPOT11.MAG:19:0	f98995ca5a70	Yoshinoya Honpo
+SPOT/SPOT11.MAG:20:0	c38633953a22	Gourmetism
+SPOT/SPOT11.MAG:21:0	f7726361d4bf	Takadaya
+SPOT/SPOT11.MAG:22:0	5937c3af316f	Ishidaan
+SPOT/SPOT11.MAG:23:0	e019014f2c16	Man Shokudo
+SPOT/SPOT11.MAG:24:0	385545bbde33	Kido
+SPOT/SPOT11.MAG:25:0	878bcb0bad9b	Rairaitei
+SPOT/SPOT11.MAG:26:0	e7eb1364eb79	Mankindo
+SPOT/SPOT11.MAG:27:0	7be794bb7c53	The Matador
+SPOT/SPOT11.MAG:28:0	5ff65df853ee	The Voyager
+SPOT/SPOT11.MAG:31:0	881a37884152	Kim White Restaurant
+SPOT/SPOT11.MAG:32:0	89aebfa29287	Big Wheels Shokudo
+SPOT/SPOT11.MAG:33:0	3ec429d4d9ae	Restaurant Gal
+SPOT/SPOT11.MAG:34:0	42f1036993f6	Come-Eat Restaurant
+SPOT/SPOT11.MAG:35:0	83441bae1c12	Gourmet Heaven
+SPOT/SPOT11.MAG:36:0	255071781e85	Rairaiken
+SPOT/SPOT11.MAG:39:0	960dc6cb7d6b	Come Again
+SPOT/SPOT11.MAG:40:0	ba9c54d4f522	Celebration Shokudo
+SPOT/SPOT11.MAG:42:0	d85d146e6ae6	Seishun Shokudo
+SPOT/SPOT11.MAG:45:0	7a7900e0eb16	Gourmet Third Man
+SPOT/SPOT11.MAG:46:0	df0e9959897c	Our Restaurant
+SPOT/SPOT11.MAG:47:0	c70ffdf4cd9d	The Mild
+SPOT/SPOT11.MAG:48:0	6603f8769d2a	Big Bite Shokudo
+SPOT/SPOT11.MAG:50:0	6f1960827f26	Yang No.1
+SPOT/SPOT11.MAG:52:0	523d672e64fd	Blue Beer Sea
+SPOT/SPOT11.MAG:53:0	6da7b3d03e61	Kitten Forest
+SPOT/SPOT12.MAG:15:0	d112ca428b91	Old Rokku
+SPOT/SPOT12.MAG:16:0	512ca7b1e41c	Asakusa House
+SPOT/SPOT12.MAG:17:0	512e30fe544b	Umeya
+SPOT/SPOT12.MAG:18:0	e6bccba07d8a	Tsugaru Asakusa
+SPOT/SPOT12.MAG:19:0	ee40dd76ca26	Restaurant Kinzo
+SPOT/SPOT12.MAG:20:0	974547861686	Taro Shokudo
+SPOT/SPOT12.MAG:21:0	98283c76f102	Buddha Jumps the Wall
+SPOT/SPOT12.MAG:23:0	d44465b0cd6b	Rotarin
+SPOT/SPOT12.MAG:24:0	7d873071a469	Five-Man Shokudo
+SPOT/SPOT12.MAG:25:0	db34490028db	Enka Shokudo
+SPOT/SPOT12.MAG:27:0	8c73478c988c	Pink Flower Shokudo
+SPOT/SPOT12.MAG:28:0	04bb04ba0370	Satsuki
+SPOT/SPOT12.MAG:29:0	dd49cc0d2ed5	Midori-beya
+SPOT/SPOT12.MAG:30:0	88c626bde9f5	Ajisai
+SPOT/SPOT12.MAG:31:0	0d8ca3ea4559	Red Brick Castle
+SPOT/SPOT12.MAG:32:0	2f838b23e5ff	Kirin Cafe
+SPOT/SPOT12.MAG:35:0	2dcfbd54bc09	Asakusa Shiniseya
+SPOT/SPOT12.MAG:36:0	38f2a87e9325	Hakuchuken
+SPOT/SPOT12.MAG:37:0	f0c9f0242b8b	Cafe Pure Love Diary
+SPOT/SPOT12.MAG:38:0	2e3b32eebb4b	Hikarian
+SPOT/SPOT12.MAG:40:0	eb3d6ad082ec	Windsor Village
+SPOT/SPOT12.MAG:41:0	2829dfa1906a	Allure
+SPOT/SPOT12.MAG:42:0	59653b52baa4	Taishu Shokudo
+SPOT/SPOT12.MAG:43:0	532e8ccbe877	Asakusa Ichiban
+SPOT/SPOT12.MAG:44:0	d6d9c0012e1c	Kinka Restaurant
+SPOT/SPOT12.MAG:46:0	1d2543a19a7b	Asakusa Ramen
+SPOT/SPOT12.MAG:47:0	68104143d9c4	Hatsuyuki
+SPOT/SPOT12.MAG:48:0	b60fbc024014	Hamburg Oniyama
+SPOT/SPOT12.MAG:49:0	ca649ae82a7f	Fox Shop
+SPOT/SPOT12.MAG:50:0	16d85f96cb8d	Sugihara Kitchen
+SPOT/SPOT12.MAG:52:0	f2bc99ad34f9	Angel-ya
+SPOT/SPOT13.MAG:14:0	a049c7dd1a73	Student Shokudo
+SPOT/SPOT13.MAG:17:0	a588bfa282fb	Taste of First Love
+SPOT/SPOT13.MAG:20:0	0eeaef843969	Music Shokudo
+SPOT/SPOT13.MAG:21:0	f786ea1f5215	Hamburg Shokudo
+SPOT/SPOT13.MAG:22:0	5904d834f879	Real Yummy
+SPOT/SPOT13.MAG:23:0	5201e87e840c	Formosa
+SPOT/SPOT13.MAG:25:0	1a623d131f9d	Gomoku-ya
+SPOT/SPOT13.MAG:26:0	cfb8d96e0fd6	Genkiya
+SPOT/SPOT13.MAG:27:0	0c9e884f53df	Manly Restaurant
+SPOT/SPOT13.MAG:28:0	d17950672340	Kawanari Shokudo
+SPOT/SPOT13.MAG:29:0	3b79317e2a29	Fujita Shokuji
+SPOT/SPOT13.MAG:30:0	0640309d1de0	Wonderful Shokudo
+SPOT/SPOT13.MAG:35:0	ec2b2002fe10	Baba-jin
+SPOT/SPOT13.MAG:36:0	9158d621a1e4	Rocket Boy
+SPOT/SPOT13.MAG:38:0	cbfcc62b034f	Kurenai Tennyo
+SPOT/SPOT13.MAG:39:0	5b48ae6506e3	Ishi no Hohoemi
+SPOT/SPOT13.MAG:40:0	1020cff8ae79	Fin de Siecle Cuisine
+SPOT/SPOT13.MAG:41:0	34e394223106	Stateless Cuisine
+SPOT/SPOT13.MAG:42:0	4dc319124f2e	Ozoku Zaemon
+SPOT/SPOT13.MAG:45:0	fabf6d66f2eb	Ryori Daikokuten
+SPOT/SPOT13.MAG:46:0	5a9034bc910d	Stone Age Cuisine
+SPOT/SPOT13.MAG:47:0	c6054d78bffb	Campus Cuisine Sakuma
+SPOT/SPOT13.MAG:48:0	fe192f8ba237	Julius Caesar
+SPOT/SPOT13.MAG:49:0	c0309062e18e	Fujishima Shokudo
+SPOT/SPOT13.MAG:50:0	00133ed071c7	Kyoto Cuisine Jesy
+SPOT/SPOT13.MAG:51:0	b0351a9197f9	Italian Cuisine
+SPOT/SPOT13.MAG:52:0	bc524c2493e0	Lawson Cafe
+SPOT/SPOT13.MAG:53:0	12b8c66863d7	Young Folks Restaurant
+SPOT/SPOT14.MAG:14:0	0fcbff5ea0e9	Kuro's Inn
+SPOT/SPOT14.MAG:16:0	a3983f84dea5	Maru-Maru-ken
+SPOT/SPOT14.MAG:18:0	2818e7aacc77	Totto-chan's Place
+SPOT/SPOT14.MAG:20:0	edb0e2e4a394	Restaurant Horin
+SPOT/SPOT14.MAG:21:0	7cb525a578d9	Hercules
+SPOT/SPOT14.MAG:22:0	71aa4b9f1175	Condor
+SPOT/SPOT14.MAG:23:0	a88df5087e2c	Momomusume
+SPOT/SPOT14.MAG:25:0	2f84e8ea977d	Cindy's European Cuisine
+SPOT/SPOT14.MAG:26:0	83ef66771e25	Restaurant Chih-ming
+SPOT/SPOT14.MAG:29:0	b35bae0489ec	Ebisuken
+SPOT/SPOT14.MAG:30:0	b11788a2ab93	Seishun Kissa Yuyaken
+SPOT/SPOT14.MAG:32:0	c8c556eb0a0b	Shota's Sushi
+SPOT/SPOT14.MAG:33:0	b0351a9197f9	Italian Cuisine
+SPOT/SPOT14.MAG:39:0	e763f17fc928	Ushiwakamaru
+SPOT/SPOT14.MAG:40:0	0e41854847b9	Benkei
+SPOT/SPOT14.MAG:41:0	38c5e2d1a90c	Jamaica House
+SPOT/SPOT14.MAG:42:0	bd41cd609802	Mike Mike
+SPOT/SPOT14.MAG:43:0	3ccdc9824a1f	Tachibana Shokujidokoro
+SPOT/SPOT14.MAG:44:0	4a610f83283e	Mitsuhashi Shokudo
+SPOT/SPOT14.MAG:45:0	5d2171b343a4	Kiyoharu's Hamburg
+SPOT/SPOT14.MAG:46:0	e992975929ca	Suzuki Shinya
+SPOT/SPOT14.MAG:47:0	a978cb4d6fbd	Hitotoki Restaurant
+SPOT/SPOT14.MAG:48:0	863dac87e23a	Wafu European Cuisine
+SPOT/SPOT14.MAG:49:0	f4c1c78dadd4	Genki Shokudo
+SPOT/SPOT14.MAG:50:0	2bfba7f2cab9	Queen British Cuisine
+SPOT/SPOT14.MAG:51:0	680992c0ce17	Italian Noble
+SPOT/SPOT2.MAG:20:0	561240b1752e	Daisukeya
+SPOT/SPOT2.MAG:22:0	ef49662ef5fd	Little Tanuki
+SPOT/SPOT2.MAG:24:0	43655497dc27	Restaurant Baroque
+SPOT/SPOT2.MAG:27:0	19650de7a3ad	Arashi
+SPOT/SPOT2.MAG:28:0	9062b58f17dc	Midoribayashi
+SPOT/SPOT2.MAG:29:0	f9386b530e89	Aka Tombo
+SPOT/SPOT2.MAG:34:0	5b7c1375bff7	PSD Shokudo
+SPOT/SPOT2.MAG:35:0	ce79ff38e6c4	Shibitei
+SPOT/SPOT2.MAG:40:0	f20cd1dcb81a	Restaurant Aloha
+SPOT/SPOT2.MAG:43:0	91023ebfec14	Gourmet Room
+SPOT/SPOT2.MAG:44:0	e2d7883b3294	Honjo's Kitchen
+SPOT/SPOT2.MAG:45:0	a3983f84dea5	Maru-Maru-ken
+SPOT/SPOT2.MAG:47:0	8ac2c2ce5671	Dublin
+SPOT/SPOT3.MAG:16:0	c84a60f8fd91	Restaurant Kawamura
+SPOT/SPOT3.MAG:17:0	a9b268bed320	D's Table
+SPOT/SPOT3.MAG:24:0	a5726f7421c2	Penguin Shokujiya
+SPOT/SPOT3.MAG:27:0	6de91030b2eb	Shoka Honpo
+SPOT/SPOT3.MAG:33:0	a6244752f870	Tenryu
+SPOT/SPOT3.MAG:34:0	81447b645eb6	Restaurant Ai
+SPOT/SPOT3.MAG:35:0	fcbb6e3f25d3	Seiyo Ryori
+SPOT/SPOT3.MAG:36:0	3cec3dd61dd5	Kofuku Gourmet
+SPOT/SPOT3.MAG:37:0	2d3f9702b731	Calorie Shokudo
+SPOT/SPOT3.MAG:39:0	b785ff4580b4	Mana-tei
+SPOT/SPOT3.MAG:40:0	d80fa8adc938	Cafe Omiya
+SPOT/SPOT3.MAG:44:0	cea602cf6586	Nippon Aji Shokudo
+SPOT/SPOT3.MAG:46:0	f04bdb948d70	Hamlet
+SPOT/SPOT3.MAG:48:0	ba3df51064dc	Beef Cuisine Perfect
+SPOT/SPOT3.MAG:50:0	0d1031a79ad7	Rococo Rose Hall
+SPOT/SPOT3.MAG:51:0	a6118dd4ebfa	NT$10 Restaurant Joe
+SPOT/SPOT3.MAG:53:0	200b5325cb22	The Kitchen
+SPOT/SPOT4.MAG:14:0	34f283b7f881	Big Eater House Champion
+SPOT/SPOT4.MAG:15:0	b149c12ce648	The Little Prince
+SPOT/SPOT4.MAG:16:0	845546a1861f	Diana Shokudo
+SPOT/SPOT4.MAG:17:0	7b67adf6c012	Mankantei
+SPOT/SPOT4.MAG:19:0	d6a49bc4daed	American Steakhouse
+SPOT/SPOT4.MAG:24:0	4135002dd8d2	Taisho House
+SPOT/SPOT4.MAG:28:0	ffa6314f5381	Tokyo Rose
+SPOT/SPOT4.MAG:29:0	5ec4c441ccc3	London Bridge Cuisine
+SPOT/SPOT4.MAG:33:0	96fe2e80d971	Itaria Cuisine
+SPOT/SPOT4.MAG:34:0	ad888d595c4f	British Kitchen Den
+SPOT/SPOT4.MAG:40:0	dd505480a29d	Hakurai Cafe Oda
+SPOT/SPOT4.MAG:41:0	679b80cc9a3a	Restaurant Kuroki
+SPOT/SPOT4.MAG:44:0	4ae179c0a904	Western Dinner Pandora
+SPOT/SPOT4.MAG:45:0	10349c9fd927	Hiroyuki Restaurant
+SPOT/SPOT4.MAG:46:0	828dee3b0f4b	Steak Heaven Shogun
+SPOT/SPOT4.MAG:48:0	5d05b161eb43	Restaurant Ikeda
+SPOT/SPOT4.MAG:52:0	ea14e67db401	Redhead Restaurant
+SPOT/SPOT4.MAG:53:0	9142d026f664	Meiji Sogyodo
+SPOT/SPOT5.MAG:18:0	3f69f8e4065b	Everybody's Seiyotei
+SPOT/SPOT5.MAG:20:0	bd6df597a1f7	Shiroki Music Restaurant
+SPOT/SPOT5.MAG:21:0	9e2f3b0aac08	Florida Kitchen
+SPOT/SPOT5.MAG:25:0	ceae0e9e9fdd	Hahatei Honpo
+SPOT/SPOT5.MAG:26:0	8a53455025d2	Hachikumaan
+SPOT/SPOT5.MAG:27:0	c2ed5c2e5c8e	Tiger Granny
+SPOT/SPOT5.MAG:28:0	5280324724a2	Daisuketei II
+SPOT/SPOT5.MAG:29:0	b6fdeff65d7c	Restaurant Nangoku
+SPOT/SPOT5.MAG:30:0	829544aa43f0	Restaurant Jasmine
+SPOT/SPOT5.MAG:31:0	63dc9d4cee0e	Restaurant Red Wine Papa
+SPOT/SPOT5.MAG:32:0	6c6cb322aaa1	Yamanote Hamburgtei
+SPOT/SPOT5.MAG:33:0	6e3514190ba2	Rurara-tei
+SPOT/SPOT5.MAG:36:0	6c21c52b8107	Yamada Ramen
+SPOT/SPOT5.MAG:38:0	d08c00cc43d6	Cafe de Yamamoto
+SPOT/SPOT5.MAG:41:0	4ac43dc9b751	Restaurant Wawayarin
+SPOT/SPOT5.MAG:42:0	03db350bfef2	Grain Shop
+SPOT/SPOT5.MAG:43:0	1d8aa55daaaa	Lungshan Temple Gate
+SPOT/SPOT5.MAG:44:0	90bcea3c6277	Gourmet 2001
+SPOT/SPOT5.MAG:46:0	d3dd579df737	Ideya
+SPOT/SPOT5.MAG:47:0	9d222d99c14c	Shirakawatei
+SPOT/SPOT5.MAG:48:0	a6142e48a38a	Everybody's Place
+SPOT/SPOT5.MAG:49:0	8a5632684958	Shingi's Place
+SPOT/SPOT5.MAG:50:0	f53c82a796cc	Little Seed
+SPOT/SPOT5.MAG:51:0	ee44c9b61810	Himawari
+SPOT/SPOT5.MAG:52:0	09443f40b76c	Ryomiya
+SPOT/SPOT5.MAG:53:0	cb0155a196fa	Radish Field
+SPOT/SPOT6.MAG:14:0	dc0601c4b1be	Kawamoto House
+SPOT/SPOT6.MAG:16:0	4c2d392a56c4	Todorokitei
+SPOT/SPOT6.MAG:18:0	29db8eaac527	Kitchen Concerto
+SPOT/SPOT6.MAG:20:0	c6ad87909b2c	Chef Yamashita No.X
+SPOT/SPOT6.MAG:21:0	4d5762403abc	Little Girl's Kitchen
+SPOT/SPOT6.MAG:24:0	076431378500	Eyes Wide Open
+SPOT/SPOT6.MAG:25:0	e7e790bb1495	Fairy House
+SPOT/SPOT6.MAG:27:0	fa2ea4d20519	Summer Obasan
+SPOT/SPOT6.MAG:28:0	51b05e37d447	Mr. C's Place
+SPOT/SPOT6.MAG:29:0	c5cd5ae38fab	Kitchen Reiko
+SPOT/SPOT6.MAG:32:0	0b25912d42ab	D'Omon
+SPOT/SPOT6.MAG:33:0	61091088de4d	Oita Kitchen
+SPOT/SPOT6.MAG:34:0	fc58c75687de	Restaurant Yagi
+SPOT/SPOT6.MAG:35:0	47042e1cb49f	Yanagiya
+SPOT/SPOT6.MAG:36:0	360955f555ee	Hello Inn
+SPOT/SPOT6.MAG:37:0	d81d452ccbcc	Tokyo Seito Honpo
+SPOT/SPOT6.MAG:39:0	d4931036d338	Station Restaurant
+SPOT/SPOT6.MAG:40:0	d7b1a2c41ceb	Seiyo Shokudo Dona
+SPOT/SPOT6.MAG:41:0	2e4d13ee6715	Restaurant Kobayashi
+SPOT/SPOT6.MAG:43:0	451658c19a9f	Holly Kawanishi's Place
+SPOT/SPOT6.MAG:46:0	d4dfad128654	The Emperor
+SPOT/SPOT6.MAG:47:0	1d5ba31b830b	The Boss's Cooking
+SPOT/SPOT6.MAG:49:0	9f7ec7f30405	Blue Dog-ken
+SPOT/SPOT6.MAG:50:0	422d5e8d7dd2	Mieken
+SPOT/SPOT6.MAG:51:0	9353c951ea42	Gourmet King
+SPOT/SPOT6.MAG:52:0	24c061bcf6d7	Honest Restaurant
+SPOT/SPOT7.MAG:15:0	89f72e9ec9f8	Restaurant Taiyo
+SPOT/SPOT7.MAG:17:0	1843f77e7ffb	Fuji Restaurant
+SPOT/SPOT7.MAG:21:0	0d3b8d25d08b	Sakamotoken
+SPOT/SPOT7.MAG:22:0	7dde8416e34a	Kitchen Komiyama
+SPOT/SPOT7.MAG:23:0	54f20604c5a1	Irabutei
+SPOT/SPOT7.MAG:26:0	59653b52baa4	Taishu Shokudo
+SPOT/SPOT7.MAG:28:0	69e82e575302	Cafe de Bizet
+SPOT/SPOT7.MAG:30:0	4d9cf70edf97	Hilltop Cafe
+SPOT/SPOT7.MAG:33:0	72dfdea42ad0	Little White House
+SPOT/SPOT7.MAG:34:0	27c6525529b6	Shokudo
+SPOT/SPOT7.MAG:36:0	074567aedc8a	Taishu Restaurant
+SPOT/SPOT7.MAG:38:0	31efa3a5221b	Buyer Shokudo
+SPOT/SPOT7.MAG:40:0	217c53686ce4	Polar Bear
+SPOT/SPOT7.MAG:41:0	7105c3639411	Restaurant Odakyu
+SPOT/SPOT7.MAG:45:0	1896d9a0118c	Restaurant Komatsu
+SPOT/SPOT7.MAG:48:0	4a32c7bf16af	Urashima Taro Honpo
+SPOT/SPOT7.MAG:51:0	c5b1d11ef9c2	Restaurant Block Castle
+SPOT/SPOT8.MAG:14:0	e88ceb2196fc	Udagawa Kitchen
+SPOT/SPOT8.MAG:15:0	16701c973870	Hello Shokudo
+SPOT/SPOT8.MAG:16:0	127c1a00b67e	Little Chef
+SPOT/SPOT8.MAG:18:0	ab1210d6add6	Restaurant Den'en
+SPOT/SPOT8.MAG:19:0	d86c156b639a	Fragrant Hut
+SPOT/SPOT8.MAG:21:0	00b916f1fb7d	Cafe Victor
+SPOT/SPOT8.MAG:24:0	796f143d0f51	Happy Gourmet
+SPOT/SPOT8.MAG:26:0	ac76fa9b8a2d	Cafe Sunday
+SPOT/SPOT8.MAG:29:0	31de180c3adf	Manraido
+SPOT/SPOT8.MAG:33:0	215672fcbd5b	Tamura Bistro
+SPOT/SPOT8.MAG:34:0	5d538543ddfc	Restaurant Mori
+SPOT/SPOT8.MAG:35:0	267d2d13ec1e	17-ya
+SPOT/SPOT8.MAG:37:0	d69263ef2630	Eat-n-Drink-tei
+SPOT/SPOT8.MAG:39:0	dceea0017723	Mugiya Shokudo
+SPOT/SPOT8.MAG:40:0	a0afe59c2955	Strawberry Shokudo
+SPOT/SPOT8.MAG:42:0	0fd5eb7b039c	Shokudo Akaneya
+SPOT/SPOT8.MAG:44:0	f076caeb02c6	World of Stars
+SPOT/SPOT8.MAG:45:0	accb37019af7	Mediterranean
+SPOT/SPOT8.MAG:48:0	0a0d2c2c34b1	Do Honpo
+SPOT/SPOT8.MAG:49:0	8feb8efbe002	Gourmet Jackson
+SPOT/SPOT8.MAG:50:0	f30ccb11ffcc	Shoseitei
+SPOT/SPOT8.MAG:51:0	2d4b38a2b7f2	Red Guard
+SPOT/SPOT8.MAG:52:0	a20c1b5139c2	Green Tank
+SPOT/SPOT8.MAG:53:0	28c75399af8b	Avieis
+SPOT/SPOT9.MAG:14:0	47a9eff4ce9e	Restaurant Beep-Bo
+SPOT/SPOT9.MAG:17:0	8379a0f13acf	Iguana-tei
+SPOT/SPOT9.MAG:18:0	5c8717381c09	Cut Shokudo
+SPOT/SPOT9.MAG:21:0	cb91f6e2a4f8	Shirakabaya
+SPOT/SPOT9.MAG:22:0	dacdd55672b6	Restaurant Lemon
+SPOT/SPOT9.MAG:24:0	3c90ac4709ec	Gourmand
+SPOT/SPOT9.MAG:25:0	bed16b696eb5	Number 1 Gourmet
+SPOT/SPOT9.MAG:27:0	1e9a0f3b6554	Restaurant Hirai
+SPOT/SPOT9.MAG:28:0	6d9087dcd041	Restaurant Truth
+SPOT/SPOT9.MAG:29:0	634c92116af5	Restaurant Hamako
+SPOT/SPOT9.MAG:30:0	66bbf887b076	Romania
+SPOT/SPOT9.MAG:31:0	4937d314006e	Bimido
+SPOT/SPOT9.MAG:32:0	98ab07747674	Restaurant Hiroyuki
+SPOT/SPOT9.MAG:33:0	1a26d4d41667	Restaurant Ryu
+SPOT/SPOT9.MAG:38:0	aa4ccc6bbd79	Himawari-do
+SPOT/SPOT9.MAG:39:0	7c3d749d5258	Kirin Shokudo
+SPOT/SPOT9.MAG:42:0	683c727f9bd8	Gourmet Celebrate
+SPOT/SPOT9.MAG:44:0	229ab882bf37	Bistro Terayamaan
+SPOT/SPOT9.MAG:45:0	eb788968a76a	Drama-tei
+SPOT/SPOT9.MAG:50:0	76e3b2226870	Cafe Hottest
+SPOT/SPOT9.MAG:51:0	8778c8761609	Satakeya
+SPOT/SPOT9.MAG:53:0	c602636db185	Tulip-ken

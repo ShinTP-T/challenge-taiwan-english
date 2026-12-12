@@ -1,0 +1,78 @@
+id	sha1	en
+EVENT/EVENT02.EVT:20:0	337a68661c66	Cough cough! A small kitchen fire!%nFire gear kept the loss to NT$1,000. Back to work!
+EVENT/EVENT03.EVT:20:0	4b7f15837fb7	Oh no, the kitchen is ablaze!%nNo fire gear: NT$200,000 in damage.%nWe must close tomorrow for repairs.
+EVENT/EVENT04.EVT:20:0	13e504a53542	Sniff, sniff... A gas leak! Repairs:%nNT$500.%nThe customers have lost their appetite.
+EVENT/EVENT08.EVT:19:0	f116c7661112	Health inspection!%nA bit dirty -- we got a warning.%nFine: NT$1,000.
+EVENT/EVENT12.EVT:24:0	c9c040ffcbd5	Aaaah!! Robbers! Terrifying!%nThey took NT$100,000 + today's sales.
+EVENT/EVENT30.EVT:19:0	295f8a283186	Health inspection.%nFilthy! A serious warning.%nFine: NT$10,000.
+EVENT/EVENT31.EVT:19:0	a382e4a09eb1	Noodles are all the rage lately!
+EVENT/EVENT32.EVT:19:0	99c0f860de66	Great!%nWe ranked up! Bonus: NT$400,000.
+EVENT/EVENT33.EVT:19:0	49d005d656dd	Great!%nWe ranked up! Bonus: NT$450,000.
+EVENT/EVENT34.EVT:19:0	ee1aa5e8f770	Great!%nWe ranked up! Bonus: NT$500,000.
+EVENT/EVENT35.EVT:19:0	4391f3601ba8	Great!%nWe ranked up! Bonus: NT$550,000.
+EVENT/EVENT36.EVT:19:0	a34bba8d4fce	Great!%nWe ranked up! Bonus: NT$1 million.
+EVENT/EVENT37.EVT:19:0	2830dd35087c	Local mag ranking! Bonus: NT$50,000.
+EVENT/EVENT38.EVT:19:0	9fc55bb04f4e	Yay! Local mag No.1! Bonus: NT$200,000.
+EVENT/EVENT39.EVT:19:0	f50fc03ca572	City mag ranking! Bonus: NT$100,000.
+EVENT/EVENT40.EVT:19:0	43e950a5abab	Wow! First City mag No.1! NT$1 million!
+EVENT/EVENT41.EVT:19:0	377cd27cd86c	City mag No.1! Bonus: NT$500,000.
+EVENT/EVENT42.EVT:19:0	c3a535196a77	Ranked in the City mag at last! NT$500,000!
+EVENT/EVENT43.EVT:20:0	994b01f13a20	Congrats! Local mag No.1 at last!%nFirst-time bonus: NT$1 million.
+EVENT/EVENT44.EVT:19:0	0b0206a6a546	You made the local mag rankings!%nFirst-time bonus: NT$200,000.
+MENU/MENU1.MCL:2:0	3bad4e6cbc9e	Soft Drinks
+MENU/MENU1.MCL:5:0	17817c00730d	Noodles
+MENU/MENU1.MCL:6:0	3737f7ab1b6e	Fried Foods
+MENU/MENU1.MCL:9:0	773cb071803c	Hot Pots
+MENU/J1/R1J1-07.MEN:10:0	33b7bdb07842	Taiwan Draft Beer
+MENU/J1/R1J1-08.MEN:10:0	c2d34cb8ba28	Taiwan Dark Beer
+MENU/J1/R2J1-04.MEN:10:0	606212667f14	Blue Hawaii
+MENU/J1/R3J1-06.MEN:10:0	2b40effc879e	Wu Chia Pi Liquor
+MENU/J1/R3J1-09.MEN:10:0	b612b9c49dbd	Aged Shaoxing Wine
+MENU/J1/R3J1-10.MEN:10:0	d1cf5319acf6	Deer Antler Wine
+MENU/J10/R6J10-01.MEN:10:0	5396e26b78aa	Game
+MENU/J11/R3J11-01.MEN:10:0	00819e763eb2	Chef's Special Meat
+MENU/J11/R4J11-04.MEN:10:0	b93a8af3c1fb	Chef's Seafood Doria
+MENU/J12/R0J12-14.MEN:10:0	41c3e9f44e9d	Rice Noodle Soup
+MENU/J12/R1J12-10.MEN:10:0	b48d1673d1c4	Ba-wan
+MENU/J12/R1J12-13.MEN:10:0	97ec915375c9	Bean Noodle Thick Soup
+MENU/J12/R2J12-07.MEN:10:0	7d5229727dee	Shrimp Thick Soup
+MENU/J12/R2J12-11.MEN:10:0	602bc3e88b06	Stir-Fried Squid
+MENU/J12/R2J12-12.MEN:10:0	844649e7892c	Mushroom Pork Thick Soup
+MENU/J12/R2J12-15.MEN:10:0	f010b56f244f	Braised Eel Thick Soup
+MENU/J12/R3J12-08.MEN:10:0	3b6bb89e8e0c	Pork Rib Soup
+MENU/J12/R3J12-09.MEN:10:0	90c559f8fe9c	Seafood Congee
+MENU/J12/R3J12-16.MEN:10:0	64955e346d10	Singapore Bak Kut Teh
+MENU/J2/R2J2-08.MEN:10:0	9255fb50015d	Papaya Milk
+MENU/J2/R2J2-09.MEN:10:0	4960a790ffef	Bubble Milk Tea
+MENU/J4/R0J4-08.MEN:10:0	78edad2cfb14	Sliced Goose
+MENU/J4/R1J4-10.MEN:10:0	282be306830f	Herbal Pork Ribs
+MENU/J4/R2J4-09.MEN:10:0	8794f7e87f79	Stir-Fried Beef
+MENU/J4/R2J4-12.MEN:10:0	61a843e309c3	Hakka Stir-Fry
+MENU/J4/R2J4-14.MEN:10:0	a4d037f2a3eb	Be Nice to Me
+MENU/J4/R2J4-17.MEN:10:0	5f04bf81cb5c	Sesame Oil Chicken
+MENU/J4/R3J4-18.MEN:10:0	71c8f2e61e0f	Softshell Turtle King
+MENU/J4/R4J4-11.MEN:10:0	bdacf8fea56b	Line Busy
+MENU/J4/R4J4-13.MEN:10:0	bdf69b9ccbc3	Let's Go
+MENU/J5/R0J5-14.MEN:10:0	0780146cc974	Eight-Treasure Noodles
+MENU/J5/R1J5-19.MEN:10:0	f96f892a1c6b	Danzai Noodles
+MENU/J5/R1J5-21.MEN:10:0	6157d5248e46	Angelica Duck Vermicelli
+MENU/J5/R2J5-16.MEN:10:0	7d3e944fc2aa	Intestine Vermicelli
+MENU/J5/R2J5-17.MEN:10:0	c3219a3a6ea9	Trout Noodles
+MENU/J5/R2J5-20.MEN:10:0	689d12340161	Lamb Fried Noodles
+MENU/J5/R2J5-22.MEN:10:0	bbe3cab1a39d	Tainan Eel Noodles
+MENU/J5/R3J5-15.MEN:10:0	e8dd682f0629	Fengding Fish Noodles
+MENU/J5/R3J5-18.MEN:10:0	5aee3b173d6d	Beef Noodle Soup
+MENU/J6/R0J6-12.MEN:10:0	0b0cb109e914	Stinky Tofu
+MENU/J6/R1J6-15.MEN:10:0	b3a02ad13138	Fried Wontons
+MENU/J6/R1J6-16.MEN:10:0	4a32711217ee	Fried Spring Rolls
+MENU/J6/R2J6-13.MEN:10:0	92f317011144	Tempura
+MENU/J6/R4J6-14.MEN:10:0	f956c973d3f3	It's You
+MENU/J8/R3J8-06.MEN:10:0	f6b1e8664463	Mixed Gravy Rice
+MENU/J8/R3J8-07.MEN:10:0	0c2c2de7be13	Shrimp Gravy Rice
+MENU/J9/R1J9-01.MEN:10:0	21bbb2998aeb	Korean Hot Pot
+MENU/J9/R2J9-02.MEN:10:0	76991b96c909	Clay Pot Fish Head
+MENU/J9/R3J9-03.MEN:10:0	a520fbfa6715	Tom Yum Seafood Hot Pot
+MENU/J9/R3J9-05.MEN:10:0	6840cc47f62f	Seafood Hot Pot
+MENU/J9/R3J9-06.MEN:10:0	af42dee505a1	Shanghai Spicy Hot Pot
+SOUNDS/BGM/MUSIC.BCL:1:0	5396e26b78aa	Game
+SOUNDS/BGM/MUSIC.BCL:4:0	858e2a225a55	Mellow 1  walk.wav

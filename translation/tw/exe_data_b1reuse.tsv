@@ -1,0 +1,14 @@
+id	sha1	en
+data:99b4e40118e5	99b4e40118e5	Bistro files (*.bis)|*.bis||
+data:f6bbff84ad80	f6bbff84ad80	Cannot load the star image.
+data:647d09f81a5b	647d09f81a5b	Cannot load the busy-cook image.
+data:4b5baf2af682	4b5baf2af682	Cannot load the idle-cook image.
+data:f5e7fe3689fb	f5e7fe3689fb	Cannot load the weather image.
+data:bcfe86a26586	bcfe86a26586	Cannot load the face image.
+data:1727771baf6d	1727771baf6d	Cannot load the category image.
+data:8e9c5722846c	8e9c5722846c	Cannot load the plate image.
+data:24499bb8c831	24499bb8c831	Cannot load the dish image.
+data:2c4337d4c344	2c4337d4c344	Cannot load the speech image.
+data:a0224a0ba56a	a0224a0ba56a	Cannot load the base palette.
+data:545689e49b03	545689e49b03	Year %d, %d/%d %s
+data:cbd42035c665	cbd42035c665	Magazine file not found.
