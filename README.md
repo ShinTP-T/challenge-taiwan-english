@@ -255,6 +255,7 @@ No Chinese or Japanese source text is stored in this repository.
   [docs/third_party.md](docs/third_party.md).
 
 This is a non-commercial fan work. Code: MIT; English text and documents: CC BY 4.0. See [LICENSE.md](LICENSE.md).
-Also available: [The Bistro - English Edition](https://github.com/ShinTP-T/the-bistro-english).
+Also available: [The Bistro - English Edition](https://github.com/ShinTP-T/the-bistro-english) and
+[The Bistro 2 - English Edition](https://github.com/ShinTP-T/the-bistro-2-english).
 
 <p align="center"><sub>Made with care for a small, strange, wonderful restaurant game, from Tokyo to Taipei.</sub></p>
